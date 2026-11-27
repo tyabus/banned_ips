@@ -1,5 +1,5 @@
 #
-# Last Update: 20/11/2026
+# Last Update: 27/11/2026
 #
 /ipv6 firewall address-list
 add list=Blacklist comment="The Shadowserver Foundation, Inc." address=2001:470:1:c84::/64
@@ -154,13 +154,16 @@ add list=Blacklist comment="212477" address=2a0b:64c0:f804::/48
 add list=Blacklist comment="212477" address=2a0b:64c0:f806::/47
 add list=Blacklist comment="212477" address=2a0b:64c0:f808::/48
 add list=Blacklist comment="212477" address=2a0b:64c0:fe00::/47
+add list=Blacklist comment="212477" address=2a0b:64c0:fe04::/48
 add list=Blacklist comment="212477" address=2a0b:64c0:ff01::/48
+add list=Blacklist comment="212477" address=2a0b:64c0:ff84::/48
 add list=Blacklist comment="212477" address=2a0b:64c0:ffe0::/47
 add list=Blacklist comment="212477" address=2a0b:64c0:fff1::/48
 add list=Blacklist comment="212477" address=2a0b:b680::/29
 add list=Blacklist comment="212477" address=2a0e:97c0:180::/44
 add list=Blacklist comment="212477" address=2a12:bec0:340::/44
-add list=Blacklist comment="212477" address=2a13:9402::/32
+#add list=Blacklist comment="212477" address=2a13:9402::/32
+add list=Blacklist comment="212477" address=2a13:9500:20d::/48
 # AS204603 LOWPINGS DIGITAL SERVICES S.R.L
 add list=Blacklist comment="204603" address=2a14:7580:ffff::/48
 # AS210352 Yijia Xu
@@ -170,6 +173,7 @@ add list=Blacklist comment="210352" address=2a0f:1cc5:f00::/45
 add list=Blacklist comment="210352" address=2a0f:1cc5:f08::/47
 add list=Blacklist comment="210352" address=2a0f:1cc5:f10::/48
 add list=Blacklist comment="210352" address=2a0f:1cc5:f12::/47
+add list=Blacklist comment="210352" address=2a0f:1cc5:f14::/48
 add list=Blacklist comment="210352" address=2a0f:1cc5:fff::/48
 # AS215540 GLOBAL CONNECTIVITY SOLUTIONS LLP
 add list=Blacklist comment="215540" address=2a00:b703:fff1::/48
@@ -301,6 +305,7 @@ add list=Blacklist comment="61272" address=2a04:2181:c010::/47
 add list=Blacklist comment="61272" address=2a04:2181:c012::/48
 # AS399486 12651980 CANADA INC.
 add list=Blacklist comment="399486" address=2001:550:601::/48
+add list=Blacklist comment="399486" address=2a0b:ac00::/30
 add list=Blacklist comment="399486" address=2a0f:63c0::/29
 add list=Blacklist comment="399486" address=2a0f:85c1:3d9::/48
 add list=Blacklist comment="399486" address=2a0f:b240:c::/48
@@ -312,6 +317,7 @@ add list=Blacklist comment="399486" address=2a0f:b240:1400::/48
 add list=Blacklist comment="399486" address=2a0f:b240:1402::/48
 add list=Blacklist comment="399486" address=2a0f:b240:1408::/47
 add list=Blacklist comment="399486" address=2a0f:b240:1410::/48
+add list=Blacklist comment="399486" address=2a0f:b240:1417::/48
 add list=Blacklist comment="399486" address=2a0f:e3c0::/29
 add list=Blacklist comment="399486" address=2a13:c3c4::/30
 # AS44097 CLEMENT CAVADORE
@@ -343,6 +349,7 @@ add list=Blacklist comment="47890" address=2a10:9100:a::/48
 add list=Blacklist comment="39798" address=2001:67c:2db8::/48
 add list=Blacklist comment="39798" address=2a0a:c800::/31
 add list=Blacklist comment="39798" address=2a0a:c802::/45
+add list=Blacklist comment="39798" address=2a0a:c802:8::/48
 # AS41436 Kamatera Inc
 add list=Blacklist comment="41436" address=2a06:c5c0:200::/48
 add list=Blacklist comment="41436" address=2a07:3b80:3::/48
@@ -465,6 +472,8 @@ add list=Blacklist comment="215039" address=2a0a:6044:ac50::/44
 add list=Blacklist comment="215039" address=2a0f:85c1:3c9::/48
 # AS400328 Intelligence Hosting LLC
 add list=Blacklist comment="400328" address=2a14:c380:12::/48
+# AS40124 QuickMeg Inc
+add list=Blacklist comment="40124" address=2602:299:10::/44
 # AS54990 1337 Services LLC
 add list=Blacklist comment="54990" address=2001:67c:235c::/48
 # AS39287 Materialism s.r.l.
@@ -550,7 +559,6 @@ add list=Blacklist comment="207567" address=2a0d:d940:90a0::/48
 # AS214279 DASABO OU
 add list=Blacklist comment="214279" address=2a05:cfc0:3::/48
 add list=Blacklist comment="214279" address=2a05:cfc0:4::/48
-add list=Blacklist comment="214279" address=2a0c:b641:ce0::/44
 # AS215730 H2NEXUS CLOUD SERVICES - FZCO
 add list=Blacklist comment="215730" address=2a0b:4142::/31
 add list=Blacklist comment="215730" address=2a0e:d600::/32
@@ -693,7 +701,6 @@ add list=Blacklist comment="44947" address=2a13:9e40::/29
 # AS51852 Private Layer INC
 add list=Blacklist comment="51852" address=2a02:29b8::/32
 add list=Blacklist comment="51852" address=2a09:4d45::/32
-add list=Blacklist comment="51852" address=2a0f:dd40::/29
 # AS264617 GRUPO PANAGLOBAL 15 S.A
 add list=Blacklist comment="264617" address=2803:9e40::/32
 add list=Blacklist comment="264617" address=2a0a:20c0::/29
@@ -728,6 +735,8 @@ add list=Blacklist comment="215206" address=2a0b:7100:2::/48
 # AS200514 KnownSRV Ltd.
 add list=Blacklist comment="200514" address=2a0a:2c40::/48
 add list=Blacklist comment="200514" address=2a0a:2c41::/48
+# AS216014 BestDC Limited
+add list=Blacklist comment="216014" address=2a02:c880::/45
 # AS26042 FiberState, LLC
 add list=Blacklist comment="26042" address=2602:294::/47
 add list=Blacklist comment="26042" address=2602:294:2::/48
@@ -993,7 +1002,7 @@ add list=Blacklist comment="198037" address=2a13:7dc0:2000::/36
 add list=Blacklist comment="198037" address=2a13:7dc0:4000::/36
 add list=Blacklist comment="198037" address=2a13:7dc7:fffb::/48
 add list=Blacklist comment="198037" address=2a13:7dc7:fffc::/48
-add list=Blacklist comment="198037" address=2a13:7dc7:fffe::/47
+add list=Blacklist comment="198037" address=2a13:7dc7:fffe::/48
 # AS204457 Atlantis Telekomunikasyon Bilisim Hizmetleri San. ve Tic. Ltd. Sti.
 add list=Blacklist comment="204457" address=2a0a:a580::/29
 # AS205787 Public Cloud Ltd.
@@ -1079,8 +1088,6 @@ add list=Blacklist comment="215659" address=2a0f:85c1:356::/48
 # AS210718 FIVE CYBER HOST SECURITY S.R.L.
 add list=Blacklist comment="210718" address=2a0f:9400:7e01::/48
 # AS212512 Detai Prosperous Technologies Limited
-#add list=Blacklist comment="212512" address=2403:fbc0:a001::/48
-#add list=Blacklist comment="212512" address=2a07:d885:1::/48
 #add list=Blacklist comment="212512" address=2a07:d885:4::/47
 #add list=Blacklist comment="212512" address=2a07:d885:6::/48
 # AS39351 31173 Services AB
@@ -1254,7 +1261,6 @@ add list=Blacklist comment="273113" address=2803:6850:5::/48
 add list=Blacklist comment="214762" address=2a05:dfc1:1410::/44
 add list=Blacklist comment="214762" address=2a06:1283:8904::/48
 add list=Blacklist comment="214762" address=2a06:1283:890c::/48
-add list=Blacklist comment="214762" address=2a06:9801:79d::/48
 add list=Blacklist comment="214762" address=2a06:9801:3400::/40
 add list=Blacklist comment="214762" address=2a06:9801:3500::/44
 add list=Blacklist comment="214762" address=2a07:54c1:c000::/44
@@ -1375,6 +1381,8 @@ add list=Blacklist comment="25369" address=2a09:a702:6::/47
 add list=Blacklist comment="25369" address=2a09:a702:8::/47
 add list=Blacklist comment="25369" address=2a0b:b840::/29
 add list=Blacklist comment="25369" address=2a0f:2c80:1::/48
+# AS58325 Hydra Communications Ltd
+#add list=Blacklist comment="58325" address=2a01:4020:40::/44
 # AS215125 Church of Cyberology
 add list=Blacklist comment="215125" address=2001:67c:e60::/48
 # AS215691 AP INTERACTIVE SOLUTIONS SL
@@ -1421,6 +1429,7 @@ add list=Blacklist comment="199415" address=2a12:bec4:1f0::/44
 add list=Blacklist comment="202831" address=2a0c:b641:610::/45
 add list=Blacklist comment="202831" address=2a0d:d940:700::/40
 add list=Blacklist comment="202831" address=2a0e:e000::/32
+add list=Blacklist comment="202831" address=2a0e:e001:11::/48
 # AS14956 RouterHosting LLC
 #add list=Blacklist comment="14956" address=2602:fa59:2::/47
 #add list=Blacklist comment="14956" address=2602:fa59:4::/46
@@ -1514,3 +1523,15 @@ add list=Blacklist comment="42675" address=2a0c:dd40::/29
 add list=Blacklist comment="42675" address=2a0e:1c80:3::/48
 # AS268624 Gamers Club Ltda
 add list=Blacklist comment="268624" address=2804:5408::/32
+# AS200651 FlokiNET ehf
+add list=Blacklist comment="200651" address=2a06:1700::/46
+add list=Blacklist comment="200651" address=2a06:1700:4::/48
+add list=Blacklist comment="200651" address=2a06:1700:100::/48
+# AS219359 Edge Core FZE
+add list=Blacklist comment="219359" address=2a05:1640:1::/48
+# AS218143 Nexus Partners Limited
+add list=Blacklist comment="218143" address=2602:f700:13::/48
+# AS34689 Castlegem SRL
+add list=Blacklist comment="34689" address=2a05:5502::/32
+add list=Blacklist comment="34689" address=2a13:9400::/30
+add list=Blacklist comment="34689" address=2a13:9404::/32

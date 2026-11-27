@@ -1,5 +1,5 @@
 #
-# Last Update: 20/11/2026
+# Last Update: 27/11/2026
 #
 /ip firewall address-list
 add list=Blacklist comment="CENSYS Unlisted (AS237 Old legacy netblock)" address=192.35.168.0/23
@@ -418,7 +418,6 @@ add list=Blacklist comment="206264" address=217.60.16.0/24
 add list=Blacklist comment="63961" address=103.28.120.0/22
 add list=Blacklist comment="63961" address=103.84.156.0/24
 add list=Blacklist comment="63961" address=103.140.181.0/24
-add list=Blacklist comment="63961" address=103.147.242.0/23
 add list=Blacklist comment="63961" address=103.157.134.0/23
 add list=Blacklist comment="63961" address=103.159.2.0/24
 add list=Blacklist comment="63961" address=163.47.36.0/22
@@ -632,7 +631,6 @@ add list=Blacklist comment="210644" address=185.103.102.0/23
 add list=Blacklist comment="210644" address=185.104.151.0/24
 add list=Blacklist comment="210644" address=185.125.100.0/22
 add list=Blacklist comment="210644" address=185.197.74.0/24
-add list=Blacklist comment="210644" address=185.221.196.0/24
 add list=Blacklist comment="210644" address=185.230.143.0/24
 add list=Blacklist comment="210644" address=185.246.217.0/24
 add list=Blacklist comment="210644" address=193.8.215.0/24
@@ -830,8 +828,7 @@ add list=Blacklist comment="212477" address=80.174.4.0/23
 add list=Blacklist comment="212477" address=80.174.6.0/24
 add list=Blacklist comment="212477" address=80.174.200.0/23
 add list=Blacklist comment="212477" address=80.174.202.0/24
-add list=Blacklist comment="212477" address=80.174.205.0/24
-add list=Blacklist comment="212477" address=80.174.206.0/23
+add list=Blacklist comment="212477" address=80.174.204.0/22
 add list=Blacklist comment="212477" address=82.108.214.0/24
 add list=Blacklist comment="212477" address=84.245.18.0/24
 add list=Blacklist comment="212477" address=84.245.29.0/24
@@ -968,7 +965,6 @@ add list=Blacklist comment="215540" address=45.87.152.0/24
 add list=Blacklist comment="215540" address=45.89.60.0/24
 add list=Blacklist comment="215540" address=45.93.10.0/23
 add list=Blacklist comment="215540" address=45.93.213.0/24
-add list=Blacklist comment="215540" address=45.93.214.0/24
 add list=Blacklist comment="215540" address=45.95.232.0/23
 add list=Blacklist comment="215540" address=45.130.127.0/24
 add list=Blacklist comment="215540" address=45.140.204.0/23
@@ -1071,6 +1067,7 @@ add list=Blacklist comment="215540" address=157.22.240.0/24
 add list=Blacklist comment="215540" address=160.20.156.0/23
 add list=Blacklist comment="215540" address=170.168.136.0/22
 add list=Blacklist comment="215540" address=171.22.16.0/24
+add list=Blacklist comment="215540" address=177.166.44.0/23
 add list=Blacklist comment="215540" address=178.17.53.0/24
 add list=Blacklist comment="215540" address=178.17.57.0/24
 add list=Blacklist comment="215540" address=178.17.58.0/24
@@ -1112,7 +1109,6 @@ add list=Blacklist comment="215540" address=185.247.184.0/24
 add list=Blacklist comment="215540" address=188.119.121.0/24
 add list=Blacklist comment="215540" address=188.130.196.0/22
 add list=Blacklist comment="215540" address=188.130.205.0/24
-add list=Blacklist comment="215540" address=191.133.145.0/24
 add list=Blacklist comment="215540" address=193.32.176.0/24
 add list=Blacklist comment="215540" address=193.38.228.0/22
 add list=Blacklist comment="215540" address=193.39.208.0/24
@@ -1273,6 +1269,8 @@ add list=Blacklist comment="132203" address=150.109.140.0/22
 add list=Blacklist comment="132203" address=150.109.144.0/20
 add list=Blacklist comment="132203" address=150.109.160.0/19
 add list=Blacklist comment="132203" address=150.109.192.0/18
+add list=Blacklist comment="132203" address=150.248.128.0/19
+add list=Blacklist comment="132203" address=150.248.160.0/20
 add list=Blacklist comment="132203" address=156.240.88.0/22
 add list=Blacklist comment="132203" address=161.120.0.0/16
 add list=Blacklist comment="132203" address=162.14.0.0/19
@@ -1293,9 +1291,7 @@ add list=Blacklist comment="132203" address=162.62.160.0/21
 add list=Blacklist comment="132203" address=162.62.168.0/22
 add list=Blacklist comment="132203" address=162.62.208.0/20
 add list=Blacklist comment="132203" address=162.62.224.0/20
-add list=Blacklist comment="132203" address=162.62.240.0/23
-add list=Blacklist comment="132203" address=162.62.243.0/24
-add list=Blacklist comment="132203" address=162.62.244.0/22
+add list=Blacklist comment="132203" address=162.62.240.0/21
 add list=Blacklist comment="132203" address=162.62.248.0/23
 add list=Blacklist comment="132203" address=162.62.250.0/24
 add list=Blacklist comment="132203" address=162.62.252.0/23
@@ -1352,6 +1348,7 @@ add list=Blacklist comment="214961" address=94.154.32.0/24
 add list=Blacklist comment="214961" address=104.239.66.0/24
 add list=Blacklist comment="214961" address=104.249.10.0/24
 add list=Blacklist comment="214961" address=195.177.94.0/24
+add list=Blacklist comment="214961" address=199.104.59.0/24
 add list=Blacklist comment="214961" address=199.104.61.0/24
 add list=Blacklist comment="214961" address=199.104.63.0/24
 add list=Blacklist comment="214961" address=217.217.97.0/24
@@ -1440,6 +1437,7 @@ add list=Blacklist comment="62068" address=194.124.234.0/24
 # AS64439 IT Outsourcing LLC
 add list=Blacklist comment="64439" address=31.56.208.0/24
 add list=Blacklist comment="64439" address=31.56.211.0/24
+add list=Blacklist comment="64439" address=31.57.19.0/24
 add list=Blacklist comment="64439" address=31.57.20.0/24
 add list=Blacklist comment="64439" address=31.59.37.0/24
 add list=Blacklist comment="64439" address=31.59.126.0/24
@@ -1450,6 +1448,7 @@ add list=Blacklist comment="64439" address=94.232.44.0/24
 add list=Blacklist comment="64439" address=94.232.46.0/24
 add list=Blacklist comment="64439" address=109.205.56.0/24
 add list=Blacklist comment="64439" address=217.60.10.0/24
+add list=Blacklist comment="64439" address=217.60.17.0/24
 add list=Blacklist comment="64439" address=217.60.71.0/24
 add list=Blacklist comment="64439" address=217.60.186.0/24
 # AS215208 PT Citra Celebas Multimedia
@@ -1461,6 +1460,8 @@ add list=Blacklist comment="51115" address=78.155.198.0/24
 add list=Blacklist comment="51115" address=81.161.98.0/23
 add list=Blacklist comment="51115" address=132.243.176.0/22
 add list=Blacklist comment="51115" address=132.243.180.0/24
+add list=Blacklist comment="51115" address=177.122.6.0/24
+add list=Blacklist comment="51115" address=177.122.96.0/24
 add list=Blacklist comment="51115" address=178.248.232.0/21
 add list=Blacklist comment="51115" address=185.65.148.0/22
 add list=Blacklist comment="51115" address=185.94.108.0/22
@@ -1532,11 +1533,13 @@ add list=Blacklist comment="201814" address=194.180.48.0/23
 add list=Blacklist comment="201814" address=195.3.220.0/22
 add list=Blacklist comment="201814" address=212.23.222.0/24
 # AS205299 MEVSPACE sp. z o.o.
+#add list=Blacklist comment="205299" address=80.47.25.0/24
 #add list=Blacklist comment="205299" address=149.86.224.0/24
 #add list=Blacklist comment="205299" address=185.16.37.0/24
 # AS207208 MEVSPACE sp. z o.o.
 #add list=Blacklist comment="207208" address=5.181.191.0/24
 add list=Blacklist comment="207208" address=31.77.75.0/24
+add list=Blacklist comment="207208" address=46.202.12.0/24
 add list=Blacklist comment="207208" address=48.103.222.0/24
 #add list=Blacklist comment="207208" address=80.47.28.0/22
 add list=Blacklist comment="207208" address=82.108.210.0/24
@@ -1544,6 +1547,7 @@ add list=Blacklist comment="207208" address=82.108.210.0/24
 #add list=Blacklist comment="207208" address=149.50.123.0/24
 add list=Blacklist comment="207208" address=153.76.221.0/24
 add list=Blacklist comment="207208" address=178.95.185.0/24
+add list=Blacklist comment="207208" address=179.254.72.0/24
 add list=Blacklist comment="207208" address=217.60.92.0/23
 # AS213794 Subinet Sp. z o.o.
 #add list=Blacklist comment="213794" address=5.181.189.0/24
@@ -1566,7 +1570,6 @@ add list=Blacklist comment="214693" address=85.239.155.0/24
 add list=Blacklist comment="214693" address=104.234.18.0/24
 add list=Blacklist comment="214693" address=169.128.69.0/24
 add list=Blacklist comment="214693" address=169.128.70.0/23
-add list=Blacklist comment="214693" address=187.98.248.0/24
 # AS201861 Aleksejs Pinajevs
 add list=Blacklist comment="201861" address=89.106.85.0/24
 add list=Blacklist comment="201861" address=94.183.199.0/24
@@ -1584,6 +1587,7 @@ add list=Blacklist comment="61272" address=84.46.211.0/24
 add list=Blacklist comment="61272" address=84.46.214.0/24
 add list=Blacklist comment="61272" address=85.206.160.0/20
 add list=Blacklist comment="61272" address=85.206.240.0/22
+add list=Blacklist comment="61272" address=85.234.184.0/24
 add list=Blacklist comment="61272" address=86.38.109.0/24
 add list=Blacklist comment="61272" address=86.38.110.0/24
 add list=Blacklist comment="61272" address=86.38.158.0/23
@@ -1738,10 +1742,12 @@ add list=Blacklist comment="198831" address=176.124.34.0/24
 add list=Blacklist comment="198831" address=179.66.189.0/24
 add list=Blacklist comment="198831" address=185.164.53.0/24
 add list=Blacklist comment="198831" address=185.253.54.0/24
+add list=Blacklist comment="198831" address=191.44.86.0/24
 add list=Blacklist comment="198831" address=193.42.119.0/24
 add list=Blacklist comment="198831" address=194.156.94.0/24
 add list=Blacklist comment="198831" address=194.156.127.0/24
 add list=Blacklist comment="198831" address=212.107.26.0/24
+add list=Blacklist comment="198831" address=217.216.251.0/24
 add list=Blacklist comment="198831" address=217.217.72.0/24
 add list=Blacklist comment="198831" address=222.167.201.0/24
 # AS210558 1337 Services GmbH
@@ -1763,6 +1769,7 @@ add list=Blacklist comment="210558" address=91.206.169.0/24
 add list=Blacklist comment="210558" address=124.198.131.0/24
 add list=Blacklist comment="210558" address=124.198.132.0/24
 add list=Blacklist comment="210558" address=146.19.69.0/24
+add list=Blacklist comment="210558" address=147.90.107.0/24
 add list=Blacklist comment="210558" address=147.90.182.0/24
 add list=Blacklist comment="210558" address=147.90.214.0/24
 add list=Blacklist comment="210558" address=147.90.219.0/24
@@ -1837,7 +1844,6 @@ add list=Blacklist comment="41436" address=195.238.121.0/24
 # AS215728 Kamatera Inc
 add list=Blacklist comment="215728" address=5.199.22.0/24
 add list=Blacklist comment="215728" address=31.57.7.0/24
-add list=Blacklist comment="215728" address=45.91.194.0/24
 add list=Blacklist comment="215728" address=45.146.202.0/24
 add list=Blacklist comment="215728" address=46.37.111.0/24
 add list=Blacklist comment="215728" address=50.114.70.0/24
@@ -1846,7 +1852,6 @@ add list=Blacklist comment="215728" address=51.194.241.0/24
 add list=Blacklist comment="215728" address=77.246.220.0/24
 add list=Blacklist comment="215728" address=79.172.192.0/24
 add list=Blacklist comment="215728" address=80.93.192.0/24
-add list=Blacklist comment="215728" address=85.31.47.0/24
 add list=Blacklist comment="215728" address=85.239.154.0/24
 add list=Blacklist comment="215728" address=94.118.26.0/24
 add list=Blacklist comment="215728" address=94.118.96.0/24
@@ -2285,9 +2290,12 @@ add list=Blacklist comment="34534" address=31.58.192.0/23
 add list=Blacklist comment="34534" address=31.58.194.0/24
 add list=Blacklist comment="34534" address=37.44.238.0/23
 add list=Blacklist comment="34534" address=45.152.163.0/24
+add list=Blacklist comment="34534" address=157.173.5.0/24
+add list=Blacklist comment="34534" address=157.173.6.0/24
 add list=Blacklist comment="34534" address=185.142.53.0/24
 add list=Blacklist comment="34534" address=185.157.246.0/23
 add list=Blacklist comment="34534" address=192.54.244.0/24
+add list=Blacklist comment="34534" address=192.88.183.0/24
 add list=Blacklist comment="34534" address=194.55.137.0/24
 add list=Blacklist comment="34534" address=194.55.189.0/24
 add list=Blacklist comment="34534" address=194.59.221.0/24
@@ -2314,6 +2322,7 @@ add list=Blacklist comment="49434" address=185.142.54.0/23
 add list=Blacklist comment="49434" address=185.177.45.0/24
 add list=Blacklist comment="49434" address=185.177.46.0/23
 add list=Blacklist comment="49434" address=185.198.20.0/22
+add list=Blacklist comment="49434" address=193.177.0.0/24
 add list=Blacklist comment="49434" address=193.177.162.0/24
 add list=Blacklist comment="49434" address=193.177.182.0/24
 add list=Blacklist comment="49434" address=193.178.0.0/24
@@ -2332,6 +2341,7 @@ add list=Blacklist comment="151873" address=103.70.114.0/23
 # AS51396 Pfcloud UG (haftungsbeschrankt)
 add list=Blacklist comment="51396" address=5.175.215.0/24
 add list=Blacklist comment="51396" address=23.176.184.0/24
+add list=Blacklist comment="51396" address=31.57.37.0/24
 add list=Blacklist comment="51396" address=31.57.185.0/24
 add list=Blacklist comment="51396" address=45.135.193.0/24
 add list=Blacklist comment="51396" address=45.135.194.0/24
@@ -2386,6 +2396,7 @@ add list=Blacklist comment="203446" address=91.109.45.0/24
 add list=Blacklist comment="203446" address=92.242.166.0/24
 add list=Blacklist comment="203446" address=93.90.74.0/24
 add list=Blacklist comment="203446" address=141.229.57.0/24
+add list=Blacklist comment="203446" address=141.229.65.0/24
 add list=Blacklist comment="203446" address=157.173.32.0/24
 add list=Blacklist comment="203446" address=163.5.195.0/24
 add list=Blacklist comment="203446" address=185.50.255.0/24
@@ -2416,9 +2427,7 @@ add list=Blacklist comment="202226" address=144.31.236.0/24
 add list=Blacklist comment="202226" address=150.241.81.0/24
 add list=Blacklist comment="202226" address=193.202.84.0/24
 # AS214279 DASABO OU
-add list=Blacklist comment="214279" address=43.240.149.0/24
 add list=Blacklist comment="214279" address=102.215.228.0/24
-add list=Blacklist comment="214279" address=151.241.14.0/24
 # AS215730 H2NEXUS CLOUD SERVICES - FZCO
 add list=Blacklist comment="215730" address=2.26.167.0/24
 add list=Blacklist comment="215730" address=2.26.191.0/24
@@ -2508,13 +2517,23 @@ add list=Blacklist comment="198584" address=68.164.70.0/24
 add list=Blacklist comment="198584" address=68.164.72.0/24
 add list=Blacklist comment="198584" address=72.244.62.0/24
 add list=Blacklist comment="198584" address=72.244.65.0/24
+add list=Blacklist comment="198584" address=74.0.55.0/24
 add list=Blacklist comment="198584" address=78.154.116.0/24
 add list=Blacklist comment="198584" address=78.154.122.0/24
+add list=Blacklist comment="198584" address=82.109.98.0/24
+add list=Blacklist comment="198584" address=82.109.189.0/24
 add list=Blacklist comment="198584" address=83.245.64.0/24
 add list=Blacklist comment="198584" address=85.133.216.0/24
+add list=Blacklist comment="198584" address=87.82.235.0/24
+add list=Blacklist comment="198584" address=87.83.2.0/24
+add list=Blacklist comment="198584" address=87.85.133.0/24
 add list=Blacklist comment="198584" address=91.245.220.0/24
 add list=Blacklist comment="198584" address=92.246.87.0/24
+add list=Blacklist comment="198584" address=93.95.117.0/24
 add list=Blacklist comment="198584" address=94.118.7.0/24
+add list=Blacklist comment="198584" address=94.118.21.0/24
+add list=Blacklist comment="198584" address=94.118.27.0/24
+add list=Blacklist comment="198584" address=94.118.33.0/24
 add list=Blacklist comment="198584" address=94.118.71.0/24
 add list=Blacklist comment="198584" address=94.118.90.0/24
 add list=Blacklist comment="198584" address=94.118.157.0/24
@@ -2522,8 +2541,10 @@ add list=Blacklist comment="198584" address=94.118.211.0/24
 add list=Blacklist comment="198584" address=94.118.213.0/24
 add list=Blacklist comment="198584" address=94.118.219.0/24
 add list=Blacklist comment="198584" address=94.118.239.0/24
+add list=Blacklist comment="198584" address=95.135.124.0/24
 add list=Blacklist comment="198584" address=103.161.34.0/23
 add list=Blacklist comment="198584" address=143.14.65.0/24
+add list=Blacklist comment="198584" address=143.20.104.0/24
 add list=Blacklist comment="198584" address=145.79.131.0/24
 add list=Blacklist comment="198584" address=147.79.0.0/24
 add list=Blacklist comment="198584" address=151.242.148.0/24
@@ -2541,6 +2562,7 @@ add list=Blacklist comment="198584" address=192.156.217.0/24
 add list=Blacklist comment="198584" address=194.120.171.0/24
 add list=Blacklist comment="198584" address=194.120.230.0/24
 add list=Blacklist comment="198584" address=195.62.32.0/24
+add list=Blacklist comment="198584" address=200.141.178.0/24
 add list=Blacklist comment="198584" address=212.135.20.0/24
 add list=Blacklist comment="198584" address=213.214.108.0/24
 # AS216213 Lexistar Alliance Ltd.
@@ -2559,6 +2581,7 @@ add list=Blacklist comment="207471" address=185.140.55.0/24
 add list=Blacklist comment="207350" address=195.24.237.0/24
 # AS49372 w1n ltd
 add list=Blacklist comment="49372" address=185.217.2.0/24
+add list=Blacklist comment="49372" address=185.222.160.0/24
 # AS42237 w1n ltd
 add list=Blacklist comment="42237" address=91.236.116.0/24
 add list=Blacklist comment="42237" address=185.217.0.0/23
@@ -2573,6 +2596,7 @@ add list=Blacklist comment="51031" address=216.235.240.0/23
 # AS58062 w1n ltd
 add list=Blacklist comment="58062" address=216.235.243.0/24
 # AS214927 PSB HOSTING LTD
+add list=Blacklist comment="214927" address=45.129.125.0/24
 add list=Blacklist comment="214927" address=45.155.69.0/24
 add list=Blacklist comment="214927" address=82.115.223.0/24
 add list=Blacklist comment="214927" address=85.209.128.0/24
@@ -2689,11 +2713,14 @@ add list=Blacklist comment="25198" address=31.58.54.0/24
 add list=Blacklist comment="25198" address=37.98.146.0/24
 add list=Blacklist comment="25198" address=37.230.52.0/24
 add list=Blacklist comment="25198" address=40.27.107.0/24
+add list=Blacklist comment="25198" address=45.66.148.0/24
 add list=Blacklist comment="25198" address=45.132.80.0/24
 add list=Blacklist comment="25198" address=45.135.128.0/24
-add list=Blacklist comment="25198" address=45.140.186.0/24
+add list=Blacklist comment="25198" address=46.20.102.0/24
 add list=Blacklist comment="25198" address=46.20.108.0/24
+add list=Blacklist comment="25198" address=46.34.37.0/24
 add list=Blacklist comment="25198" address=46.34.38.0/24
+add list=Blacklist comment="25198" address=46.34.49.0/24
 add list=Blacklist comment="25198" address=46.34.50.0/24
 add list=Blacklist comment="25198" address=46.229.243.0/24
 add list=Blacklist comment="25198" address=46.229.251.0/24
@@ -2707,6 +2734,7 @@ add list=Blacklist comment="25198" address=77.67.91.0/24
 add list=Blacklist comment="25198" address=77.74.123.0/24
 add list=Blacklist comment="25198" address=77.93.136.0/24
 add list=Blacklist comment="25198" address=78.17.178.0/24
+add list=Blacklist comment="25198" address=79.172.193.0/24
 add list=Blacklist comment="25198" address=79.176.2.0/24
 add list=Blacklist comment="25198" address=79.176.4.0/24
 add list=Blacklist comment="25198" address=79.176.11.0/24
@@ -2715,11 +2743,14 @@ add list=Blacklist comment="25198" address=79.180.7.0/24
 add list=Blacklist comment="25198" address=79.182.34.0/24
 add list=Blacklist comment="25198" address=81.168.10.0/24
 add list=Blacklist comment="25198" address=82.24.91.0/24
+add list=Blacklist comment="25198" address=82.110.230.0/24
+add list=Blacklist comment="25198" address=83.150.216.0/24
 add list=Blacklist comment="25198" address=83.229.61.0/24
 add list=Blacklist comment="25198" address=84.21.188.0/24
 add list=Blacklist comment="25198" address=84.32.91.0/24
 add list=Blacklist comment="25198" address=85.92.115.0/24
 add list=Blacklist comment="25198" address=85.115.210.0/23
+add list=Blacklist comment="25198" address=85.189.4.0/24
 add list=Blacklist comment="25198" address=85.204.107.0/24
 add list=Blacklist comment="25198" address=86.107.178.0/23
 add list=Blacklist comment="25198" address=87.81.80.0/20
@@ -2733,16 +2764,22 @@ add list=Blacklist comment="25198" address=89.30.138.0/24
 add list=Blacklist comment="25198" address=89.34.27.0/24
 add list=Blacklist comment="25198" address=89.36.94.0/23
 add list=Blacklist comment="25198" address=89.41.180.0/23
+add list=Blacklist comment="25198" address=89.127.248.0/24
 add list=Blacklist comment="25198" address=91.221.117.0/24
+add list=Blacklist comment="25198" address=91.234.202.0/24
 add list=Blacklist comment="25198" address=91.239.148.0/24
 add list=Blacklist comment="25198" address=92.42.100.0/24
+add list=Blacklist comment="25198" address=93.90.75.0/24
+add list=Blacklist comment="25198" address=93.113.212.0/24
 add list=Blacklist comment="25198" address=93.114.194.0/24
 add list=Blacklist comment="25198" address=94.118.125.0/24
 add list=Blacklist comment="25198" address=94.118.134.0/24
 add list=Blacklist comment="25198" address=94.118.177.0/24
+add list=Blacklist comment="25198" address=94.118.231.0/24
 add list=Blacklist comment="25198" address=94.118.246.0/24
 add list=Blacklist comment="25198" address=95.133.245.0/24
 add list=Blacklist comment="25198" address=95.133.247.0/24
+add list=Blacklist comment="25198" address=95.214.38.0/23
 add list=Blacklist comment="25198" address=103.112.171.0/24
 add list=Blacklist comment="25198" address=103.121.48.0/23
 add list=Blacklist comment="25198" address=103.126.50.0/23
@@ -2756,20 +2793,20 @@ add list=Blacklist comment="25198" address=109.65.47.0/24
 add list=Blacklist comment="25198" address=109.72.124.0/24
 add list=Blacklist comment="25198" address=140.225.214.0/24
 add list=Blacklist comment="25198" address=141.11.137.0/24
-add list=Blacklist comment="25198" address=141.98.149.0/24
 add list=Blacklist comment="25198" address=147.79.16.0/24
 add list=Blacklist comment="25198" address=150.241.136.0/24
 add list=Blacklist comment="25198" address=150.241.240.0/24
 add list=Blacklist comment="25198" address=151.242.185.0/24
 add list=Blacklist comment="25198" address=151.246.131.0/24
+add list=Blacklist comment="25198" address=152.89.126.0/24
 add list=Blacklist comment="25198" address=152.237.225.0/24
-add list=Blacklist comment="25198" address=154.84.152.0/24
 add list=Blacklist comment="25198" address=155.117.180.0/24
 add list=Blacklist comment="25198" address=156.252.229.0/24
 add list=Blacklist comment="25198" address=160.21.104.0/24
 add list=Blacklist comment="25198" address=160.21.110.0/24
 add list=Blacklist comment="25198" address=162.141.80.0/24
 add list=Blacklist comment="25198" address=162.141.83.0/24
+add list=Blacklist comment="25198" address=162.141.153.0/24
 add list=Blacklist comment="25198" address=162.249.124.0/22
 add list=Blacklist comment="25198" address=163.5.206.0/24
 add list=Blacklist comment="25198" address=164.37.201.0/24
@@ -2787,6 +2824,7 @@ add list=Blacklist comment="25198" address=179.66.181.0/24
 add list=Blacklist comment="25198" address=185.101.107.0/24
 add list=Blacklist comment="25198" address=185.101.247.0/24
 add list=Blacklist comment="25198" address=185.104.63.0/24
+add list=Blacklist comment="25198" address=185.160.193.0/24
 add list=Blacklist comment="25198" address=185.169.121.0/24
 add list=Blacklist comment="25198" address=186.241.177.0/24
 add list=Blacklist comment="25198" address=187.13.74.0/24
@@ -2797,8 +2835,12 @@ add list=Blacklist comment="25198" address=192.25.212.0/24
 add list=Blacklist comment="25198" address=192.82.166.0/24
 add list=Blacklist comment="25198" address=192.132.109.0/24
 add list=Blacklist comment="25198" address=192.170.105.0/24
+add list=Blacklist comment="25198" address=193.8.212.0/24
 add list=Blacklist comment="25198" address=193.29.98.0/24
+add list=Blacklist comment="25198" address=194.39.157.0/24
 add list=Blacklist comment="25198" address=194.50.99.0/24
+add list=Blacklist comment="25198" address=194.122.80.0/24
+add list=Blacklist comment="25198" address=194.179.147.0/24
 add list=Blacklist comment="25198" address=194.246.37.0/24
 add list=Blacklist comment="25198" address=195.21.129.0/24
 add list=Blacklist comment="25198" address=195.74.93.0/24
@@ -2810,6 +2852,7 @@ add list=Blacklist comment="25198" address=212.16.79.0/24
 add list=Blacklist comment="25198" address=212.60.146.0/24
 add list=Blacklist comment="25198" address=212.87.186.0/24
 add list=Blacklist comment="25198" address=212.212.25.0/24
+add list=Blacklist comment="25198" address=212.212.29.0/24
 add list=Blacklist comment="25198" address=212.222.112.0/24
 add list=Blacklist comment="25198" address=213.182.203.0/24
 add list=Blacklist comment="25198" address=216.83.52.0/24
@@ -2882,11 +2925,8 @@ add list=Blacklist comment="214438" address=185.141.218.0/24
 add list=Blacklist comment="214438" address=185.216.20.0/23
 add list=Blacklist comment="214438" address=185.216.22.0/24
 # AS214668 AxusHost B.V.
-add list=Blacklist comment="214668" address=81.161.238.0/24
+add list=Blacklist comment="214668" address=2.26.185.0/24
 add list=Blacklist comment="214668" address=151.241.16.0/24
-add list=Blacklist comment="214668" address=185.222.160.0/24
-add list=Blacklist comment="214668" address=193.37.41.0/24
-add list=Blacklist comment="214668" address=193.37.44.0/24
 # AS50917 Diederik Focko de Zee
 add list=Blacklist comment="50917" address=45.152.39.0/24
 add list=Blacklist comment="50917" address=89.37.98.0/24
@@ -2910,6 +2950,7 @@ add list=Blacklist comment="58212" address=65.87.25.0/24
 add list=Blacklist comment="58212" address=72.14.153.0/24
 add list=Blacklist comment="58212" address=77.90.22.0/24
 add list=Blacklist comment="58212" address=82.24.106.0/24
+add list=Blacklist comment="58212" address=85.117.240.0/24
 add list=Blacklist comment="58212" address=89.124.251.0/24
 add list=Blacklist comment="58212" address=89.249.207.0/24
 add list=Blacklist comment="58212" address=91.238.123.0/24
@@ -2921,8 +2962,7 @@ add list=Blacklist comment="58212" address=104.167.24.0/24
 add list=Blacklist comment="58212" address=141.11.68.0/24
 add list=Blacklist comment="58212" address=143.14.202.0/24
 add list=Blacklist comment="58212" address=143.14.216.0/24
-add list=Blacklist comment="58212" address=153.56.228.0/23
-add list=Blacklist comment="58212" address=153.56.230.0/24
+add list=Blacklist comment="58212" address=153.56.228.0/22
 add list=Blacklist comment="58212" address=159.200.230.0/23
 add list=Blacklist comment="58212" address=163.123.244.0/24
 add list=Blacklist comment="58212" address=167.148.173.0/24
@@ -2985,13 +3025,13 @@ add list=Blacklist comment="213958" address=93.113.57.0/24
 # AS150766 CoCoDigit Ltd
 add list=Blacklist comment="150766" address=36.50.228.0/23
 add list=Blacklist comment="150766" address=157.66.166.0/24
-add list=Blacklist comment="150766" address=160.191.8.0/24
+add list=Blacklist comment="150766" address=160.191.8.0/23
 # AS215693 Bruno Andres Sampedro Trujillo
 add list=Blacklist comment="215693" address=31.6.32.0/24
 add list=Blacklist comment="215693" address=82.21.6.0/24
 # AS36829 Winstri Corporation
-add list=Blacklist comment="36829" address=104.156.148.0/23
-add list=Blacklist comment="36829" address=141.195.98.0/23
+add list=Blacklist comment="36829" address=104.156.148.0/24
+add list=Blacklist comment="36829" address=141.195.99.0/24
 add list=Blacklist comment="36829" address=172.111.56.0/24
 add list=Blacklist comment="36829" address=206.83.151.0/24
 add list=Blacklist comment="36829" address=209.142.101.0/24
@@ -2999,6 +3039,7 @@ add list=Blacklist comment="36829" address=209.142.101.0/24
 add list=Blacklist comment="215703" address=2.26.172.0/24
 add list=Blacklist comment="215703" address=5.180.82.0/24
 add list=Blacklist comment="215703" address=5.181.187.0/24
+add list=Blacklist comment="215703" address=13.141.52.0/22
 add list=Blacklist comment="215703" address=31.56.39.0/24
 add list=Blacklist comment="215703" address=31.58.58.0/24
 add list=Blacklist comment="215703" address=31.59.58.0/24
@@ -3109,6 +3150,9 @@ add list=Blacklist comment="207043" address=151.243.28.0/24
 add list=Blacklist comment="207043" address=151.243.113.0/24
 add list=Blacklist comment="207043" address=151.247.228.0/24
 add list=Blacklist comment="207043" address=156.9.124.0/23
+add list=Blacklist comment="207043" address=156.9.127.0/24
+add list=Blacklist comment="207043" address=156.9.180.0/24
+add list=Blacklist comment="207043" address=156.9.182.0/23
 add list=Blacklist comment="207043" address=167.148.195.0/24
 add list=Blacklist comment="207043" address=192.109.200.0/24
 add list=Blacklist comment="207043" address=193.111.117.0/24
@@ -3125,12 +3169,18 @@ add list=Blacklist comment="51852" address=38.244.144.0/23
 add list=Blacklist comment="51852" address=46.19.136.0/21
 add list=Blacklist comment="51852" address=50.117.15.0/24
 add list=Blacklist comment="51852" address=67.203.37.0/24
+add list=Blacklist comment="51852" address=79.110.50.0/24
 add list=Blacklist comment="51852" address=81.17.16.0/20
+add list=Blacklist comment="51852" address=81.161.238.0/24
 add list=Blacklist comment="51852" address=82.22.22.0/24
 add list=Blacklist comment="51852" address=82.22.171.0/24
 add list=Blacklist comment="51852" address=82.39.101.0/24
+add list=Blacklist comment="51852" address=83.143.113.0/24
 add list=Blacklist comment="51852" address=85.208.49.0/24
+add list=Blacklist comment="51852" address=85.208.136.0/24
+add list=Blacklist comment="51852" address=85.209.133.0/24
 add list=Blacklist comment="51852" address=92.113.227.0/24
+add list=Blacklist comment="51852" address=93.123.39.0/24
 add list=Blacklist comment="51852" address=94.26.35.0/24
 add list=Blacklist comment="51852" address=94.229.221.0/24
 add list=Blacklist comment="51852" address=104.164.74.0/24
@@ -3148,6 +3198,9 @@ add list=Blacklist comment="51852" address=184.174.69.0/24
 add list=Blacklist comment="51852" address=185.12.44.0/22
 add list=Blacklist comment="51852" address=185.114.117.0/24
 add list=Blacklist comment="51852" address=190.211.252.0/22
+add list=Blacklist comment="51852" address=193.37.41.0/24
+add list=Blacklist comment="51852" address=193.37.44.0/24
+add list=Blacklist comment="51852" address=193.47.61.0/24
 add list=Blacklist comment="51852" address=194.34.254.0/24
 # AS264617 GRUPO PANAGLOBAL 15 S.A
 add list=Blacklist comment="264617" address=43.245.119.0/24
@@ -3212,13 +3265,14 @@ add list=Blacklist comment="60404" address=149.115.109.0/24
 add list=Blacklist comment="60404" address=149.115.110.0/23
 add list=Blacklist comment="60404" address=150.129.8.0/23
 add list=Blacklist comment="60404" address=150.129.10.0/24
-add list=Blacklist comment="60404" address=163.5.50.0/24
 add list=Blacklist comment="60404" address=163.5.135.0/24
 add list=Blacklist comment="60404" address=165.140.93.0/24
 add list=Blacklist comment="60404" address=167.253.48.0/23
 add list=Blacklist comment="60404" address=167.253.51.0/24
 add list=Blacklist comment="60404" address=173.249.166.0/24
+add list=Blacklist comment="60404" address=181.201.180.0/24
 add list=Blacklist comment="60404" address=185.31.172.0/22
+add list=Blacklist comment="60404" address=188.213.220.0/24
 add list=Blacklist comment="60404" address=191.223.138.0/23
 add list=Blacklist comment="60404" address=191.223.142.0/23
 add list=Blacklist comment="60404" address=192.76.150.0/24
@@ -3283,7 +3337,9 @@ add list=Blacklist comment="53828" address=216.152.16.0/24
 add list=Blacklist comment="56387" address=93.171.7.0/24
 add list=Blacklist comment="56387" address=93.171.8.0/23
 # AS199834 IP Solus Inc
+add list=Blacklist comment="199834" address=104.224.80.0/24
 add list=Blacklist comment="199834" address=168.80.32.0/24
+add list=Blacklist comment="199834" address=174.140.226.0/24
 add list=Blacklist comment="199834" address=185.141.26.0/24
 add list=Blacklist comment="199834" address=185.188.31.0/24
 add list=Blacklist comment="199834" address=193.37.42.0/24
@@ -3315,10 +3371,6 @@ add list=Blacklist comment="59514" address=45.10.88.0/24
 add list=Blacklist comment="213388" address=45.142.193.0/24
 # AS216014 BestDC Limited
 add list=Blacklist comment="216014" address=193.47.62.0/24
-# AS215402 Asadov Ruslan Rafaelevich
-add list=Blacklist comment="215402" address=84.21.190.0/24
-# AS213474 HomeLine Broadband LLC
-add list=Blacklist comment="213474" address=85.239.147.0/24
 # AS216457 Pronect Technology LTD
 add list=Blacklist comment="216457" address=37.72.133.0/24
 # AS210328 AO ALMAZ
@@ -3365,6 +3417,7 @@ add list=Blacklist comment="26042" address=77.111.106.0/24
 add list=Blacklist comment="26042" address=78.154.108.0/24
 add list=Blacklist comment="26042" address=78.154.114.0/24
 add list=Blacklist comment="26042" address=80.240.85.0/24
+add list=Blacklist comment="26042" address=82.38.170.0/24
 add list=Blacklist comment="26042" address=96.47.167.0/24
 add list=Blacklist comment="26042" address=98.142.243.0/24
 add list=Blacklist comment="26042" address=102.129.216.0/24
@@ -3531,6 +3584,7 @@ add list=Blacklist comment="212860" address=95.182.117.0/24
 add list=Blacklist comment="212860" address=95.182.118.0/23
 add list=Blacklist comment="212860" address=176.96.241.0/24
 add list=Blacklist comment="212860" address=176.96.243.0/24
+add list=Blacklist comment="212860" address=176.96.255.0/24
 # AS152320 GOALNOW NETWORK TECHNOLOGY CO., LIMITED
 add list=Blacklist comment="152320" address=45.254.24.0/22
 add list=Blacklist comment="152320" address=103.85.72.0/22
@@ -3579,6 +3633,7 @@ add list=Blacklist comment="50053" address=5.178.3.0/24
 add list=Blacklist comment="50053" address=31.77.76.0/23
 add list=Blacklist comment="50053" address=31.77.79.0/24
 add list=Blacklist comment="50053" address=45.9.116.0/24
+add list=Blacklist comment="50053" address=45.90.16.0/24
 add list=Blacklist comment="50053" address=45.90.236.0/24
 add list=Blacklist comment="50053" address=45.128.96.0/24
 add list=Blacklist comment="50053" address=45.128.232.0/24
@@ -3646,6 +3701,7 @@ add list=Blacklist comment="50053" address=185.239.141.0/24
 add list=Blacklist comment="50053" address=185.239.142.0/24
 add list=Blacklist comment="50053" address=185.240.121.0/24
 add list=Blacklist comment="50053" address=185.250.181.0/24
+add list=Blacklist comment="50053" address=185.251.230.0/24
 add list=Blacklist comment="50053" address=185.254.158.0/24
 add list=Blacklist comment="50053" address=188.240.213.0/24
 add list=Blacklist comment="50053" address=191.223.141.0/24
@@ -3654,7 +3710,6 @@ add list=Blacklist comment="50053" address=193.17.182.0/24
 add list=Blacklist comment="50053" address=193.32.188.0/24
 add list=Blacklist comment="50053" address=193.37.68.0/24
 add list=Blacklist comment="50053" address=193.56.3.0/24
-add list=Blacklist comment="50053" address=193.124.44.0/24
 add list=Blacklist comment="50053" address=193.222.97.0/24
 add list=Blacklist comment="50053" address=194.1.132.0/22
 add list=Blacklist comment="50053" address=194.31.204.0/24
@@ -3688,7 +3743,6 @@ add list=Blacklist comment="51898" address=77.220.204.0/24
 add list=Blacklist comment="51898" address=193.36.95.0/24
 # AS64457 Matteo Fruhwald trading as PipeHost e.U.
 add list=Blacklist comment="64457" address=16.220.157.0/24
-add list=Blacklist comment="64457" address=51.241.7.0/24
 add list=Blacklist comment="64457" address=79.183.89.0/24
 add list=Blacklist comment="64457" address=94.194.144.0/22
 add list=Blacklist comment="64457" address=109.65.46.0/24
@@ -3696,7 +3750,6 @@ add list=Blacklist comment="64457" address=109.65.46.0/24
 add list=Blacklist comment="64457" address=151.242.144.0/24
 add list=Blacklist comment="64457" address=152.237.241.0/24
 add list=Blacklist comment="64457" address=167.148.190.0/24
-add list=Blacklist comment="64457" address=167.148.222.0/24
 add list=Blacklist comment="64457" address=168.222.74.0/24
 add list=Blacklist comment="64457" address=185.224.3.0/24
 add list=Blacklist comment="64457" address=188.137.158.0/24
@@ -3747,8 +3800,6 @@ add list=Blacklist comment="209823" address=195.24.245.0/24
 # AS210924 SSD Networks Limited
 add list=Blacklist comment="210924" address=185.210.157.0/24
 add list=Blacklist comment="210924" address=195.96.138.0/24
-# AS29302 Hosting Services Inc
-add list=Blacklist comment="29302" address=146.185.16.0/20
 # AS43991 Voronezh Telecom LLC
 add list=Blacklist comment="43991" address=45.8.88.0/24
 add list=Blacklist comment="43991" address=45.132.131.0/24
@@ -3874,7 +3925,7 @@ add list=Blacklist comment="60485" address=192.40.89.0/24
 #add list=Blacklist comment="60485" address=196.196.43.0/24
 #add list=Blacklist comment="60485" address=196.196.44.0/23
 #add list=Blacklist comment="60485" address=196.196.120.0/24
-#add list=Blacklist comment="60485" address=196.196.240.0/23
+#add list=Blacklist comment="60485" address=196.196.241.0/24
 #add list=Blacklist comment="60485" address=196.196.243.0/24
 #add list=Blacklist comment="60485" address=196.196.244.0/24
 # AS61336 Island Servers LTD
@@ -4151,6 +4202,7 @@ add list=Blacklist comment="43180" address=212.86.122.0/23
 add list=Blacklist comment="43180" address=213.111.157.0/24
 add list=Blacklist comment="43180" address=213.111.158.0/23
 # AS213438 ColocaTel Inc.
+add list=Blacklist comment="213438" address=5.230.212.0/24
 add list=Blacklist comment="213438" address=5.253.84.0/24
 add list=Blacklist comment="213438" address=5.253.86.0/24
 add list=Blacklist comment="213438" address=31.56.110.0/24
@@ -4162,6 +4214,9 @@ add list=Blacklist comment="213438" address=50.118.225.0/24
 add list=Blacklist comment="213438" address=78.142.18.0/24
 add list=Blacklist comment="213438" address=78.159.130.0/24
 add list=Blacklist comment="213438" address=79.124.8.0/24
+add list=Blacklist comment="213438" address=89.144.6.0/24
+add list=Blacklist comment="213438" address=89.144.11.0/24
+add list=Blacklist comment="213438" address=89.144.38.0/24
 add list=Blacklist comment="213438" address=93.152.219.0/24
 add list=Blacklist comment="213438" address=94.26.105.0/24
 add list=Blacklist comment="213438" address=185.196.220.0/24
@@ -4329,6 +4384,7 @@ add list=Blacklist comment="210387" address=104.243.247.0/24
 add list=Blacklist comment="210387" address=185.148.241.0/24
 add list=Blacklist comment="210387" address=185.148.242.0/24
 add list=Blacklist comment="210387" address=185.169.181.0/24
+add list=Blacklist comment="210387" address=191.217.208.0/24
 add list=Blacklist comment="210387" address=192.253.243.0/24
 add list=Blacklist comment="210387" address=196.251.75.0/24
 add list=Blacklist comment="210387" address=206.123.146.0/24
@@ -4376,11 +4432,13 @@ add list=Blacklist comment="400992" address=147.45.124.0/23
 add list=Blacklist comment="400992" address=185.121.12.0/24
 add list=Blacklist comment="400992" address=185.121.15.0/24
 add list=Blacklist comment="400992" address=185.143.238.0/24
+add list=Blacklist comment="400992" address=185.194.29.0/24
 add list=Blacklist comment="400992" address=185.209.74.0/24
 add list=Blacklist comment="400992" address=185.210.154.0/23
 add list=Blacklist comment="400992" address=185.214.102.0/24
 add list=Blacklist comment="400992" address=185.218.16.0/23
 add list=Blacklist comment="400992" address=185.218.19.0/24
+add list=Blacklist comment="400992" address=185.218.20.0/24
 add list=Blacklist comment="400992" address=185.219.7.0/24
 add list=Blacklist comment="400992" address=185.220.249.0/24
 add list=Blacklist comment="400992" address=185.221.22.0/24
@@ -4390,6 +4448,7 @@ add list=Blacklist comment="400992" address=185.228.72.0/24
 add list=Blacklist comment="400992" address=185.232.205.0/24
 add list=Blacklist comment="400992" address=185.236.25.0/24
 add list=Blacklist comment="400992" address=185.236.26.0/23
+add list=Blacklist comment="400992" address=185.239.140.0/24
 add list=Blacklist comment="400992" address=185.240.120.0/24
 add list=Blacklist comment="400992" address=185.245.34.0/23
 add list=Blacklist comment="400992" address=185.250.180.0/24
@@ -4464,7 +4523,6 @@ add list=Blacklist comment="204457" address=131.222.232.0/23
 add list=Blacklist comment="204457" address=153.56.208.0/23
 add list=Blacklist comment="204457" address=153.56.226.0/23
 add list=Blacklist comment="204457" address=153.56.242.0/23
-#add list=Blacklist comment="204457" address=185.148.13.0/24
 add list=Blacklist comment="204457" address=185.248.12.0/22
 add list=Blacklist comment="204457" address=188.125.163.0/24
 add list=Blacklist comment="204457" address=188.125.168.0/24
@@ -4545,6 +4603,7 @@ add list=Blacklist comment="214382" address=85.235.75.0/24
 add list=Blacklist comment="35661" address=45.157.116.0/22
 add list=Blacklist comment="35661" address=64.204.237.0/24
 add list=Blacklist comment="35661" address=77.67.9.0/24
+add list=Blacklist comment="35661" address=82.152.252.0/24
 add list=Blacklist comment="35661" address=84.75.12.0/22
 add list=Blacklist comment="35661" address=84.75.20.0/22
 add list=Blacklist comment="35661" address=95.155.152.0/24
@@ -4556,9 +4615,11 @@ add list=Blacklist comment="35661" address=185.154.152.0/22
 add list=Blacklist comment="35661" address=185.225.7.0/24
 add list=Blacklist comment="35661" address=185.234.100.0/24
 add list=Blacklist comment="35661" address=188.214.24.0/24
+add list=Blacklist comment="35661" address=188.221.66.0/24
 add list=Blacklist comment="35661" address=194.147.105.0/24
 add list=Blacklist comment="35661" address=194.147.109.0/24
 add list=Blacklist comment="35661" address=213.145.77.0/24
+add list=Blacklist comment="35661" address=217.216.209.0/24
 add list=Blacklist comment="35661" address=217.216.238.0/24
 # AS209012 MULTISOFT LLC
 add list=Blacklist comment="209012" address=2.57.216.0/22
@@ -4582,10 +4643,10 @@ add list=Blacklist comment="208137" address=213.209.159.0/24
 # AS211693 NolimitCloud s.r.o
 add list=Blacklist comment="211693" address=82.39.212.0/24
 add list=Blacklist comment="211693" address=82.108.206.0/24
+add list=Blacklist comment="211693" address=141.11.184.0/24
 add list=Blacklist comment="211693" address=143.20.32.0/24
 add list=Blacklist comment="211693" address=150.251.37.0/24
 # AS215925 VPSVAULT.HOST LTD
-add list=Blacklist comment="215925" address=45.194.67.0/24
 add list=Blacklist comment="215925" address=45.194.92.0/24
 add list=Blacklist comment="215925" address=45.198.224.0/24
 add list=Blacklist comment="215925" address=154.80.128.0/24
@@ -4655,6 +4716,8 @@ add list=Blacklist comment="43641" address=45.135.180.0/24
 add list=Blacklist comment="43641" address=74.0.19.0/24
 add list=Blacklist comment="43641" address=79.172.218.0/24
 add list=Blacklist comment="43641" address=82.158.195.0/24
+add list=Blacklist comment="43641" address=82.158.204.0/23
+add list=Blacklist comment="43641" address=82.158.206.0/24
 add list=Blacklist comment="43641" address=85.137.48.0/24
 add list=Blacklist comment="43641" address=85.137.52.0/22
 add list=Blacklist comment="43641" address=85.137.56.0/24
@@ -4833,10 +4896,7 @@ add list=Blacklist comment="207957" address=31.77.140.0/22
 add list=Blacklist comment="207957" address=31.77.188.0/24
 add list=Blacklist comment="207957" address=31.77.238.0/24
 add list=Blacklist comment="207957" address=45.149.235.0/24
-add list=Blacklist comment="207957" address=45.196.201.0/24
-add list=Blacklist comment="207957" address=45.203.183.0/24
-add list=Blacklist comment="207957" address=48.102.48.0/21
-add list=Blacklist comment="207957" address=48.102.60.0/22
+add list=Blacklist comment="207957" address=48.102.48.0/20
 add list=Blacklist comment="207957" address=48.102.208.0/20
 add list=Blacklist comment="207957" address=48.102.255.0/24
 add list=Blacklist comment="207957" address=64.188.89.0/24
@@ -4870,8 +4930,6 @@ add list=Blacklist comment="207957" address=150.241.72.0/22
 add list=Blacklist comment="207957" address=150.241.82.0/23
 add list=Blacklist comment="207957" address=150.241.100.0/22
 add list=Blacklist comment="207957" address=152.234.252.0/22
-add list=Blacklist comment="207957" address=154.80.132.0/23
-add list=Blacklist comment="207957" address=154.80.134.0/24
 add list=Blacklist comment="207957" address=178.250.186.0/24
 add list=Blacklist comment="207957" address=179.253.80.0/21
 add list=Blacklist comment="207957" address=179.253.110.0/24
@@ -4893,6 +4951,7 @@ add list=Blacklist comment="207957" address=213.176.72.0/23
 add list=Blacklist comment="207957" address=217.119.129.0/24
 # AS62403 PletX GmbH
 add list=Blacklist comment="62403" address=5.231.46.0/24
+add list=Blacklist comment="62403" address=178.92.170.0/24
 add list=Blacklist comment="62403" address=193.221.194.0/24
 add list=Blacklist comment="62403" address=194.34.252.0/24
 # AS215090 Keskin Yavuz trading as HebergTonServ
@@ -4918,9 +4977,9 @@ add list=Blacklist comment="204104" address=87.107.169.0/24
 add list=Blacklist comment="204104" address=87.107.170.0/24
 add list=Blacklist comment="204104" address=87.107.192.0/24
 add list=Blacklist comment="204104" address=87.107.194.0/23
+add list=Blacklist comment="204104" address=87.107.196.0/24
 add list=Blacklist comment="204104" address=87.107.206.0/23
 add list=Blacklist comment="204104" address=92.42.207.0/24
-add list=Blacklist comment="204104" address=94.182.228.0/24
 add list=Blacklist comment="204104" address=94.183.153.0/24
 add list=Blacklist comment="204104" address=94.183.154.0/24
 add list=Blacklist comment="204104" address=94.184.30.0/24
@@ -5050,6 +5109,7 @@ add list=Blacklist comment="43317" address=77.73.64.0/21
 add list=Blacklist comment="43317" address=91.209.70.0/24
 add list=Blacklist comment="43317" address=94.242.0.0/23
 add list=Blacklist comment="43317" address=94.242.48.0/20
+add list=Blacklist comment="43317" address=192.144.36.0/23
 # AS42532 SIA VEESP
 add list=Blacklist comment="42532" address=5.34.208.0/21
 add list=Blacklist comment="42532" address=13.140.0.0/20
@@ -5183,6 +5243,7 @@ add list=Blacklist comment="202520" address=147.79.62.0/24
 add list=Blacklist comment="216078" address=91.200.145.0/24
 add list=Blacklist comment="216078" address=91.201.87.0/24
 add list=Blacklist comment="216078" address=146.255.189.0/24
+add list=Blacklist comment="216078" address=152.89.29.0/24
 add list=Blacklist comment="216078" address=160.19.94.0/23
 add list=Blacklist comment="216078" address=185.115.163.0/24
 add list=Blacklist comment="216078" address=193.178.226.0/24
@@ -5215,7 +5276,6 @@ add list=Blacklist comment="50219" address=216.226.78.0/24
 add list=Blacklist comment="23470" address=2.26.161.0/24
 add list=Blacklist comment="23470" address=2.27.233.0/24
 add list=Blacklist comment="23470" address=5.231.61.0/24
-add list=Blacklist comment="23470" address=23.26.127.0/24
 add list=Blacklist comment="23470" address=23.26.207.0/24
 add list=Blacklist comment="23470" address=23.166.24.0/24
 add list=Blacklist comment="23470" address=31.14.9.0/24
@@ -5412,10 +5472,6 @@ add list=Blacklist comment="262415" address=177.39.16.0/21
 add list=Blacklist comment="262415" address=177.136.200.0/21
 # AS209630 LLC VASH KREDIT BANK
 add list=Blacklist comment="209630" address=31.57.208.0/24
-add list=Blacklist comment="209630" address=91.244.137.0/24
-add list=Blacklist comment="209630" address=91.244.138.0/24
-add list=Blacklist comment="209630" address=91.244.140.0/24
-add list=Blacklist comment="209630" address=91.244.143.0/24
 add list=Blacklist comment="209630" address=93.123.118.0/24
 add list=Blacklist comment="209630" address=94.125.102.0/24
 add list=Blacklist comment="209630" address=151.241.144.0/24
@@ -5439,20 +5495,18 @@ add list=Blacklist comment="273113" address=45.85.180.0/24
 add list=Blacklist comment="273113" address=45.85.183.0/24
 # AS214762 Sebastian Stefanek trading as MatHost.eu
 add list=Blacklist comment="214762" address=44.30.200.0/24
-add list=Blacklist comment="214762" address=87.76.134.0/24
 add list=Blacklist comment="214762" address=89.144.32.0/24
-add list=Blacklist comment="214762" address=89.144.44.0/24
 add list=Blacklist comment="214762" address=145.79.141.0/24
 # AS401401 Unredacted Inc
 add list=Blacklist comment="401401" address=23.154.177.0/24
 add list=Blacklist comment="401401" address=23.191.200.0/24
 # AS202412 Omegatech LTD
+add list=Blacklist comment="202412" address=45.74.7.0/24
 add list=Blacklist comment="202412" address=45.132.180.0/24
 add list=Blacklist comment="202412" address=91.92.240.0/22
 add list=Blacklist comment="202412" address=94.154.35.0/24
 add list=Blacklist comment="202412" address=94.154.40.0/24
 add list=Blacklist comment="202412" address=94.154.46.0/24
-add list=Blacklist comment="202412" address=130.12.180.0/24
 add list=Blacklist comment="202412" address=146.19.125.0/24
 add list=Blacklist comment="202412" address=158.94.208.0/22
 add list=Blacklist comment="202412" address=172.111.246.0/24
@@ -5520,6 +5574,7 @@ add list=Blacklist comment="400529" address=94.103.187.0/24
 add list=Blacklist comment="400529" address=94.231.215.0/24
 add list=Blacklist comment="400529" address=96.126.188.0/24
 add list=Blacklist comment="400529" address=104.233.130.0/24
+add list=Blacklist comment="400529" address=141.140.31.0/24
 add list=Blacklist comment="400529" address=143.203.48.0/23
 add list=Blacklist comment="400529" address=143.203.50.0/24
 add list=Blacklist comment="400529" address=151.242.81.0/24
@@ -5562,6 +5617,7 @@ add list=Blacklist comment="200373" address=209.50.160.0/19
 add list=Blacklist comment="200373" address=216.26.224.0/19
 add list=Blacklist comment="200373" address=217.181.64.0/19
 # AS209207 Digital Hosting Provider LLC
+add list=Blacklist comment="209207" address=45.93.214.0/24
 add list=Blacklist comment="209207" address=94.103.1.0/24
 add list=Blacklist comment="209207" address=138.124.79.0/24
 add list=Blacklist comment="209207" address=138.124.126.0/24
@@ -5603,7 +5659,7 @@ add list=Blacklist comment="207113" address=102.206.164.0/23
 add list=Blacklist comment="207113" address=102.209.91.0/24
 # AS209373 SWISSNET LLC
 add list=Blacklist comment="209373" address=31.56.209.0/24
-add list=Blacklist comment="209373" address=217.60.102.0/23
+add list=Blacklist comment="209373" address=217.60.103.0/24
 add list=Blacklist comment="209373" address=217.60.195.0/24
 # AS216473 Bashinskii Vadim Ruslanovich
 add list=Blacklist comment="216473" address=80.66.83.0/24
@@ -5739,7 +5795,6 @@ add list=Blacklist comment="135392" address=93.95.115.0/24
 add list=Blacklist comment="135392" address=93.152.214.0/24
 add list=Blacklist comment="135392" address=94.26.3.0/24
 add list=Blacklist comment="135392" address=104.223.26.0/24
-add list=Blacklist comment="135392" address=109.66.178.0/24
 add list=Blacklist comment="135392" address=143.14.49.0/24
 add list=Blacklist comment="135392" address=150.237.67.0/24
 add list=Blacklist comment="135392" address=150.241.209.0/24
@@ -5750,6 +5805,7 @@ add list=Blacklist comment="135392" address=178.248.79.0/24
 add list=Blacklist comment="135392" address=185.215.151.0/24
 add list=Blacklist comment="135392" address=188.221.119.0/24
 add list=Blacklist comment="135392" address=192.109.139.0/24
+add list=Blacklist comment="135392" address=193.39.185.0/24
 add list=Blacklist comment="135392" address=194.77.197.0/24
 add list=Blacklist comment="135392" address=194.77.222.0/24
 add list=Blacklist comment="135392" address=194.122.82.0/24
@@ -5800,6 +5856,7 @@ add list=Blacklist comment="212552" address=185.80.196.0/24
 add list=Blacklist comment="212552" address=185.110.191.0/24
 add list=Blacklist comment="212552" address=185.202.113.0/24
 add list=Blacklist comment="212552" address=185.215.244.0/24
+add list=Blacklist comment="212552" address=185.215.247.0/24
 add list=Blacklist comment="212552" address=185.221.237.0/24
 add list=Blacklist comment="212552" address=185.231.59.0/24
 add list=Blacklist comment="212552" address=193.36.84.0/23
@@ -5857,6 +5914,7 @@ add list=Blacklist comment="201988" address=191.217.239.0/24
 add list=Blacklist comment="25369" address=2.27.159.0/24
 add list=Blacklist comment="25369" address=2.57.17.0/24
 add list=Blacklist comment="25369" address=5.226.136.0/21
+add list=Blacklist comment="25369" address=5.230.213.0/24
 add list=Blacklist comment="25369" address=5.252.83.0/24
 add list=Blacklist comment="25369" address=31.14.254.0/24
 add list=Blacklist comment="25369" address=31.58.39.0/24
@@ -5934,6 +5992,8 @@ add list=Blacklist comment="25369" address=82.153.187.0/24
 add list=Blacklist comment="25369" address=82.153.213.0/24
 add list=Blacklist comment="25369" address=82.153.232.0/24
 add list=Blacklist comment="25369" address=82.163.5.0/24
+add list=Blacklist comment="25369" address=83.98.146.0/24
+add list=Blacklist comment="25369" address=83.98.150.0/24
 add list=Blacklist comment="25369" address=84.247.0.0/24
 add list=Blacklist comment="25369" address=84.247.40.0/22
 add list=Blacklist comment="25369" address=85.120.12.0/23
@@ -5954,6 +6014,7 @@ add list=Blacklist comment="25369" address=86.109.74.0/24
 add list=Blacklist comment="25369" address=87.76.144.0/24
 add list=Blacklist comment="25369" address=87.76.158.0/24
 add list=Blacklist comment="25369" address=87.76.173.0/24
+add list=Blacklist comment="25369" address=87.76.208.0/24
 add list=Blacklist comment="25369" address=87.83.3.0/24
 add list=Blacklist comment="25369" address=87.84.235.0/24
 add list=Blacklist comment="25369" address=87.232.99.0/24
@@ -6020,12 +6081,9 @@ add list=Blacklist comment="25369" address=178.95.163.0/24
 add list=Blacklist comment="25369" address=178.214.126.0/24
 add list=Blacklist comment="25369" address=178.219.7.0/24
 add list=Blacklist comment="25369" address=178.239.160.0/20
-add list=Blacklist comment="25369" address=181.41.211.0/24
-add list=Blacklist comment="25369" address=181.215.7.0/24
 add list=Blacklist comment="25369" address=185.3.236.0/22
 add list=Blacklist comment="25369" address=185.16.204.0/22
 add list=Blacklist comment="25369" address=185.28.252.0/22
-add list=Blacklist comment="25369" address=185.34.42.0/24
 add list=Blacklist comment="25369" address=185.38.148.0/22
 add list=Blacklist comment="25369" address=185.44.76.0/22
 add list=Blacklist comment="25369" address=185.61.156.0/22
@@ -6033,9 +6091,7 @@ add list=Blacklist comment="25369" address=185.114.224.0/24
 add list=Blacklist comment="25369" address=185.121.136.0/22
 add list=Blacklist comment="25369" address=185.125.204.0/22
 add list=Blacklist comment="25369" address=185.134.20.0/22
-add list=Blacklist comment="25369" address=185.137.12.0/24
 add list=Blacklist comment="25369" address=185.137.36.0/22
-add list=Blacklist comment="25369" address=185.141.166.0/24
 add list=Blacklist comment="25369" address=185.158.240.0/22
 add list=Blacklist comment="25369" address=185.200.204.0/22
 add list=Blacklist comment="25369" address=185.214.66.0/24
@@ -6086,8 +6142,31 @@ add list=Blacklist comment="25369" address=217.144.145.0/24
 add list=Blacklist comment="25369" address=217.144.180.0/22
 add list=Blacklist comment="25369" address=217.146.80.0/20
 add list=Blacklist comment="25369" address=222.167.192.0/24
-add list=Blacklist comment="25369" address=222.167.214.0/24
-# AS200484 Sendinblue SAS
+# AS58325 Hydra Communications Ltd
+#add list=Blacklist comment="58325" address=46.231.167.0/24
+add list=Blacklist comment="58325" address=64.204.92.0/22
+add list=Blacklist comment="58325" address=64.204.144.0/22
+#add list=Blacklist comment="58325" address=69.5.174.0/24
+add list=Blacklist comment="58325" address=86.109.88.0/22
+add list=Blacklist comment="58325" address=89.32.161.0/24
+add list=Blacklist comment="58325" address=93.118.40.0/22
+add list=Blacklist comment="58325" address=94.177.17.0/24
+add list=Blacklist comment="58325" address=94.192.56.0/21
+add list=Blacklist comment="58325" address=109.64.200.0/24
+add list=Blacklist comment="58325" address=133.157.0.0/21
+add list=Blacklist comment="58325" address=133.157.24.0/21
+add list=Blacklist comment="58325" address=160.21.76.0/22
+add list=Blacklist comment="58325" address=188.221.231.0/24
+add list=Blacklist comment="58325" address=195.178.148.0/23
+add list=Blacklist comment="58325" address=212.68.172.0/22
+add list=Blacklist comment="58325" address=212.68.184.0/22
+add list=Blacklist comment="58325" address=212.134.220.0/22
+add list=Blacklist comment="58325" address=212.135.130.0/23
+add list=Blacklist comment="58325" address=212.135.132.0/23
+add list=Blacklist comment="58325" address=212.135.136.0/23
+add list=Blacklist comment="58325" address=212.135.140.0/22
+add list=Blacklist comment="58325" address=212.135.144.0/23
+# AS200484 Brevo SAS
 add list=Blacklist comment="200484" address=1.179.120.0/21
 add list=Blacklist comment="200484" address=77.32.128.0/18
 add list=Blacklist comment="200484" address=77.32.192.0/19
@@ -6139,6 +6218,7 @@ add list=Blacklist comment="198364" address=5.175.137.0/24
 add list=Blacklist comment="198364" address=5.175.224.0/24
 add list=Blacklist comment="198364" address=31.77.227.0/24
 add list=Blacklist comment="198364" address=77.239.124.0/24
+add list=Blacklist comment="198364" address=87.232.101.0/24
 add list=Blacklist comment="198364" address=89.106.72.0/24
 add list=Blacklist comment="198364" address=94.249.227.0/24
 add list=Blacklist comment="198364" address=109.160.32.0/24
@@ -6150,12 +6230,14 @@ add list=Blacklist comment="202147" address=85.118.165.0/24
 add list=Blacklist comment="202147" address=94.249.205.0/24
 add list=Blacklist comment="202147" address=95.215.33.0/24
 add list=Blacklist comment="202147" address=165.84.229.0/24
+add list=Blacklist comment="202147" address=200.102.90.0/24
 # AS206491 BANATSYNC SRL
 add list=Blacklist comment="206491" address=5.230.5.0/24
 add list=Blacklist comment="206491" address=85.118.162.0/24
 add list=Blacklist comment="206491" address=165.84.224.0/24
 add list=Blacklist comment="206491" address=178.18.146.0/24
 add list=Blacklist comment="206491" address=188.209.129.0/24
+add list=Blacklist comment="206491" address=191.44.65.0/24
 add list=Blacklist comment="206491" address=192.145.54.0/24
 # AS199417 Serghei Samoilov
 #add list=Blacklist comment="199417" address=31.77.188.0/24
@@ -6169,6 +6251,9 @@ add list=Blacklist comment="204785" address=87.232.116.0/24
 add list=Blacklist comment="204785" address=94.249.148.0/24
 add list=Blacklist comment="204785" address=94.249.240.0/24
 add list=Blacklist comment="204785" address=130.78.190.0/24
+add list=Blacklist comment="204785" address=135.126.1.0/24
+add list=Blacklist comment="204785" address=135.126.2.0/24
+add list=Blacklist comment="204785" address=135.126.4.0/23
 add list=Blacklist comment="204785" address=144.31.150.0/24
 add list=Blacklist comment="204785" address=179.254.68.0/22
 add list=Blacklist comment="204785" address=179.254.84.0/23
@@ -6179,8 +6264,11 @@ add list=Blacklist comment="204785" address=200.102.182.0/23
 add list=Blacklist comment="204785" address=200.181.87.0/24
 add list=Blacklist comment="204785" address=201.4.73.0/24
 add list=Blacklist comment="204785" address=201.10.79.0/24
+add list=Blacklist comment="204785" address=212.66.53.0/24
 add list=Blacklist comment="204785" address=213.109.180.0/24
 # AS154383 ZORNTECH WEB SOLUTIONS
+add list=Blacklist comment="154383" address=5.83.211.0/24
+add list=Blacklist comment="154383" address=37.230.48.0/24
 add list=Blacklist comment="154383" address=91.124.12.0/24
 add list=Blacklist comment="154383" address=104.224.52.0/24
 add list=Blacklist comment="154383" address=176.53.159.0/24
@@ -6194,13 +6282,19 @@ add list=Blacklist comment="197574" address=45.194.66.0/24
 add list=Blacklist comment="197574" address=45.198.0.0/24
 add list=Blacklist comment="197574" address=130.78.25.0/24
 add list=Blacklist comment="197574" address=130.78.30.0/23
+add list=Blacklist comment="197574" address=135.126.12.0/24
+add list=Blacklist comment="197574" address=135.126.21.0/24
 add list=Blacklist comment="197574" address=153.52.138.0/24
 add list=Blacklist comment="197574" address=153.52.140.0/24
 add list=Blacklist comment="197574" address=153.52.143.0/24
+add list=Blacklist comment="197574" address=154.83.129.0/24
+add list=Blacklist comment="197574" address=154.83.149.0/24
+add list=Blacklist comment="197574" address=154.83.208.0/24
 add list=Blacklist comment="197574" address=154.86.119.0/24
 add list=Blacklist comment="197574" address=187.7.206.0/24
 add list=Blacklist comment="197574" address=187.52.44.0/23
-add list=Blacklist comment="197574" address=217.60.32.0/22
+add list=Blacklist comment="197574" address=217.60.33.0/24
+add list=Blacklist comment="197574" address=217.60.34.0/23
 add list=Blacklist comment="197574" address=217.60.151.0/24
 add list=Blacklist comment="197574" address=217.60.178.0/23
 add list=Blacklist comment="197574" address=217.60.182.0/23
@@ -6596,7 +6690,6 @@ add list=Blacklist comment="35278" address=213.109.202.0/24
 add list=Blacklist comment="41378" address=23.247.132.0/22
 add list=Blacklist comment="41378" address=31.25.88.0/23
 #add list=Blacklist comment="41378" address=37.123.195.0/24
-#add list=Blacklist comment="41378" address=37.123.196.0/24
 add list=Blacklist comment="41378" address=37.123.198.0/23
 add list=Blacklist comment="41378" address=38.59.224.0/19
 add list=Blacklist comment="41378" address=45.9.8.0/22
@@ -6651,7 +6744,6 @@ add list=Blacklist comment="141718" address=185.223.214.0/24
 add list=Blacklist comment="141718" address=185.233.17.0/24
 add list=Blacklist comment="141718" address=194.147.150.0/24
 add list=Blacklist comment="141718" address=202.71.10.0/24
-add list=Blacklist comment="141718" address=213.176.3.0/24
 # AS206804 EstNOC OU
 add list=Blacklist comment="206804" address=37.0.12.0/24
 add list=Blacklist comment="206804" address=37.77.56.0/24
@@ -6725,7 +6817,6 @@ add list=Blacklist comment="35916" address=142.171.0.0/16
 add list=Blacklist comment="35916" address=148.135.0.0/17
 add list=Blacklist comment="35916" address=154.81.0.0/16
 add list=Blacklist comment="35916" address=154.84.32.0/19
-add list=Blacklist comment="35916" address=154.84.144.0/21
 add list=Blacklist comment="35916" address=154.84.184.0/21
 add list=Blacklist comment="35916" address=154.87.0.0/16
 add list=Blacklist comment="35916" address=154.88.0.0/16
@@ -6795,11 +6886,10 @@ add list=Blacklist comment="134677" address=31.58.152.0/24
 add list=Blacklist comment="134677" address=45.127.32.0/22
 add list=Blacklist comment="134677" address=61.15.193.0/24
 add list=Blacklist comment="134677" address=77.216.5.0/24
-add list=Blacklist comment="134677" address=77.216.6.0/24
+add list=Blacklist comment="134677" address=77.216.6.0/23
 add list=Blacklist comment="134677" address=77.216.8.0/24
 add list=Blacklist comment="134677" address=92.113.124.0/24
 add list=Blacklist comment="134677" address=103.195.188.0/22
-add list=Blacklist comment="134677" address=104.234.26.0/24
 add list=Blacklist comment="134677" address=104.234.174.0/24
 add list=Blacklist comment="134677" address=104.234.177.0/24
 add list=Blacklist comment="134677" address=146.19.216.0/24
@@ -6936,6 +7026,7 @@ add list=Blacklist comment="27176" address=104.237.210.0/24
 add list=Blacklist comment="27176" address=104.237.217.0/24
 add list=Blacklist comment="27176" address=104.245.104.0/22
 add list=Blacklist comment="27176" address=107.174.30.0/24
+add list=Blacklist comment="27176" address=107.174.166.0/24
 add list=Blacklist comment="27176" address=124.158.112.0/24
 add list=Blacklist comment="27176" address=140.99.246.0/23
 add list=Blacklist comment="27176" address=142.252.184.0/24
@@ -7071,3 +7162,57 @@ add list=Blacklist comment="268624" address=200.15.50.0/24
 add list=Blacklist comment="268624" address=200.15.55.0/24
 add list=Blacklist comment="268624" address=203.159.80.0/24
 add list=Blacklist comment="268624" address=217.9.14.0/23
+# AS403092 HOSTRAM LLC
+add list=Blacklist comment="403092" address=138.226.239.0/24
+# AS200651 FlokiNET ehf
+add list=Blacklist comment="200651" address=37.156.68.0/24
+add list=Blacklist comment="200651" address=37.228.128.0/23
+add list=Blacklist comment="200651" address=85.193.77.0/24
+add list=Blacklist comment="200651" address=89.124.252.0/24
+add list=Blacklist comment="200651" address=94.198.190.0/24
+add list=Blacklist comment="200651" address=95.133.160.0/23
+add list=Blacklist comment="200651" address=95.133.164.0/24
+add list=Blacklist comment="200651" address=95.133.166.0/23
+add list=Blacklist comment="200651" address=178.17.240.0/24
+add list=Blacklist comment="200651" address=185.10.68.0/24
+add list=Blacklist comment="200651" address=185.100.84.0/22
+add list=Blacklist comment="200651" address=185.146.232.0/22
+add list=Blacklist comment="200651" address=185.165.168.0/22
+add list=Blacklist comment="200651" address=185.192.128.0/24
+add list=Blacklist comment="200651" address=185.192.131.0/24
+add list=Blacklist comment="200651" address=185.219.128.0/24
+add list=Blacklist comment="200651" address=185.246.188.0/22
+add list=Blacklist comment="200651" address=185.247.224.0/23
+add list=Blacklist comment="200651" address=185.247.226.0/24
+add list=Blacklist comment="200651" address=188.240.231.0/24
+add list=Blacklist comment="200651" address=188.241.54.0/24
+add list=Blacklist comment="200651" address=213.218.160.0/23
+# AS48409 NTK Ltd.
+add list=Blacklist comment="48409" address=91.207.238.0/23
+# AS403005 Blatant Technologies, LLC
+add list=Blacklist comment="403005" address=36.255.97.0/24
+add list=Blacklist comment="403005" address=43.228.157.0/24
+add list=Blacklist comment="403005" address=46.151.182.0/24
+add list=Blacklist comment="403005" address=64.89.160.0/23
+add list=Blacklist comment="403005" address=196.251.102.0/24
+add list=Blacklist comment="403005" address=196.251.121.0/24
+# AS219359 Edge Core FZE
+add list=Blacklist comment="219359" address=45.86.60.0/24
+add list=Blacklist comment="219359" address=132.243.160.0/24
+add list=Blacklist comment="219359" address=132.243.163.0/24
+add list=Blacklist comment="219359" address=132.243.167.0/24
+add list=Blacklist comment="219359" address=132.243.173.0/24
+add list=Blacklist comment="219359" address=132.243.186.0/23
+add list=Blacklist comment="219359" address=157.228.64.0/22
+add list=Blacklist comment="219359" address=157.228.68.0/23
+add list=Blacklist comment="219359" address=157.228.71.0/24
+add list=Blacklist comment="219359" address=185.113.8.0/24
+# AS218143 Nexus Partners Limited
+add list=Blacklist comment="218143" address=87.58.140.0/24
+add list=Blacklist comment="218143" address=199.244.180.0/23
+# AS34689 Castlegem SRL
+add list=Blacklist comment="34689" address=95.131.202.0/24
+add list=Blacklist comment="34689" address=162.254.84.0/24
+add list=Blacklist comment="34689" address=162.254.86.0/23
+add list=Blacklist comment="34689" address=162.255.152.0/24
+add list=Blacklist comment="34689" address=185.75.242.0/23
