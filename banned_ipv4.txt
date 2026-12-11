@@ -1,5 +1,5 @@
 #
-# Last Update: 04/12/2026
+# Last Update: 11/12/2026
 #
 #
 # static ingoing traffic blocklist
@@ -240,21 +240,18 @@
 -A INPUT -s 45.156.130.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.180.143.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.226.198.0/24 -j REJECT --reject-with icmp-host-unreachable
-# AS12989 BlackHOST-LTD
+# AS12989 Black HOST Ltd
 #-A INPUT -s 2.59.21.0/24 -j REJECT --reject-with icmp-host-unreachable
 #-A INPUT -s 2.59.22.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 13.141.1.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 43.240.150.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 43.240.150.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 43.255.81.0/24 -j REJECT --reject-with icmp-host-unreachable
 #-A INPUT -s 45.12.60.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 64.22.82.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 79.182.16.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 79.182.20.0/24 -j REJECT --reject-with icmp-host-unreachable
 #-A INPUT -s 86.54.28.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 134.202.246.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 134.202.250.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 134.202.253.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 165.49.254.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 168.222.185.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 168.222.186.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 173.44.246.0/23 -j REJECT --reject-with icmp-host-unreachable
@@ -289,7 +286,7 @@
 -A INPUT -s 94.247.136.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 178.255.217.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.228.251.0/24 -j REJECT --reject-with icmp-host-unreachable
-# AS49870 Alsycon B.V.
+# AS49870 Alsycon-BV
 -A INPUT -s 2.56.167.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.80.36.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.81.22.0/23 -j REJECT --reject-with icmp-host-unreachable
@@ -322,7 +319,7 @@
 -A INPUT -s 185.216.143.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.225.112.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.50.17.0/24 -j REJECT --reject-with icmp-host-unreachable
-# AS202425 IPV
+# AS202425 IP Volume inc
 #-A INPUT -s 45.140.222.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.148.144.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 80.82.64.0/22 -j REJECT --reject-with icmp-host-unreachable
@@ -413,6 +410,7 @@
 -A INPUT -s 5.183.209.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 5.187.35.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 5.187.38.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 31.57.216.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 31.220.0.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 31.220.40.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.74.41.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -832,6 +830,7 @@
 # AS212477 RoyaleHosting BV
 -A INPUT -s 37.16.74.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 37.77.151.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 37.143.0.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.8.69.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.15.208.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.15.210.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -860,6 +859,7 @@
 -A INPUT -s 45.149.154.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 46.226.124.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 46.233.44.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 48.103.144.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 58.173.112.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 61.18.156.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 61.18.200.0/22 -j REJECT --reject-with icmp-host-unreachable
@@ -871,6 +871,8 @@
 -A INPUT -s 78.17.70.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 78.17.212.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 79.110.236.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 79.176.21.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 79.176.38.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 79.182.17.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 80.93.199.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 80.174.4.0/23 -j REJECT --reject-with icmp-host-unreachable
@@ -884,6 +886,7 @@
 -A INPUT -s 84.245.29.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.203.40.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.237.92.0/22 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 87.76.205.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.85.168.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.85.172.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.101.2.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -916,15 +919,17 @@
 -A INPUT -s 147.90.222.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 147.90.224.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 147.90.248.0/21 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 151.240.132.0/22 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 151.243.19.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.243.35.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.244.93.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.244.190.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.245.240.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.246.139.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 151.246.140.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.246.156.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.246.196.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 153.52.110.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 153.76.199.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 158.173.80.0/21 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 158.173.90.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 158.173.92.0/22 -j REJECT --reject-with icmp-host-unreachable
@@ -932,7 +937,10 @@
 -A INPUT -s 158.173.115.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 161.114.0.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 162.35.242.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 163.5.102.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 165.49.106.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 165.49.247.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 167.17.32.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 170.62.96.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 170.62.101.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 170.62.105.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -960,7 +968,6 @@
 -A INPUT -s 187.15.208.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.212.133.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 192.25.231.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 192.120.126.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 192.253.211.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.9.50.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.37.248.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -971,18 +978,21 @@
 -A INPUT -s 194.31.143.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.242.159.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 195.82.132.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 198.105.182.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 203.188.173.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 203.188.174.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 203.188.180.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 204.174.220.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 206.245.152.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 209.102.232.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 209.236.218.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 212.23.198.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 212.52.12.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 212.124.94.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 212.189.28.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 212.189.42.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 213.254.162.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 213.254.172.0/23 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 216.115.185.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.119.131.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.119.132.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.216.130.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -1162,13 +1172,9 @@
 -A INPUT -s 185.236.20.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.242.247.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.247.184.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 187.98.247.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.119.121.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.130.196.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.130.205.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 191.133.78.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 191.133.146.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 191.133.169.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.32.176.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.38.228.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.39.208.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -1274,7 +1280,6 @@
 -A INPUT -s 101.32.240.0/20 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 101.33.4.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 101.33.17.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 101.33.18.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 101.33.32.0/21 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 101.33.41.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 101.33.42.0/23 -j REJECT --reject-with icmp-host-unreachable
@@ -1322,8 +1327,12 @@
 -A INPUT -s 150.109.160.0/19 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 150.109.192.0/18 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 150.248.0.0/18 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 150.248.64.0/19 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 150.248.96.0/20 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 150.248.128.0/19 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 150.248.160.0/20 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 150.248.192.0/19 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 150.248.224.0/20 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 156.240.88.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 161.120.0.0/16 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 162.14.0.0/19 -j REJECT --reject-with icmp-host-unreachable
@@ -1386,7 +1395,7 @@
 # AS136180 Beijing Tiantexin Tech. Co., Ltd.
 -A INPUT -s 103.203.56.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 116.213.45.0/24 -j REJECT --reject-with icmp-host-unreachable
-# AS205100 F3NETZE
+# AS205100 F3 Netze e.V.
 -A INPUT -s 185.220.100.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS14987 Rethem Hosting LLC
 -A INPUT -s 104.152.52.0/22 -j REJECT --reject-with icmp-host-unreachable
@@ -1494,6 +1503,7 @@
 -A INPUT -s 31.57.20.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 31.59.37.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 31.59.126.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 31.59.194.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.183.155.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.183.236.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.232.40.0/22 -j REJECT --reject-with icmp-host-unreachable
@@ -1513,13 +1523,13 @@
 -A INPUT -s 81.161.98.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 132.243.176.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 132.243.180.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 177.122.6.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 177.122.96.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 177.122.26.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 177.122.76.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 177.122.192.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 177.122.194.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 178.248.232.0/21 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.65.148.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.94.108.0/22 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 191.133.147.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 191.133.168.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS20052 Arbor Networks, Inc.
 -A INPUT -s 146.88.240.0/23 -j REJECT --reject-with icmp-host-unreachable
 # AS268105 N.F.F.NETWORK SERVICOS DE TELECOMUNICACOES LTDA
@@ -1595,7 +1605,6 @@
 #-A INPUT -s 5.181.191.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 31.77.75.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 46.202.12.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 48.103.222.0/24 -j REJECT --reject-with icmp-host-unreachable
 #-A INPUT -s 80.47.28.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.108.210.0/24 -j REJECT --reject-with icmp-host-unreachable
 #-A INPUT -s 149.50.120.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -1738,6 +1747,7 @@
 -A INPUT -s 195.226.215.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS44097 CLEMENT CAVADORE
 -A INPUT -s 149.232.189.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 185.0.52.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.27.0.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.43.214.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.222.128.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -1751,11 +1761,12 @@
 -A INPUT -s 45.140.164.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 50.117.3.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 64.204.142.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 79.176.38.0/24 -j REJECT --reject-with icmp-host-unreachable
+#-A INPUT -s 79.176.38.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.41.137.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 88.151.197.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.118.109.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 107.149.54.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 109.66.105.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 109.176.91.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 141.11.185.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.242.147.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -1824,21 +1835,19 @@
 # AS400596 Technologies Elixior
 -A INPUT -s 23.132.28.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS212720 NET2LAN SASU
--A INPUT -s 82.21.157.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 82.25.10.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 83.98.166.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 83.98.171.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 83.98.214.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.92.144.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.232.111.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.198.31.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 178.92.63.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.148.45.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 201.11.227.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 200.181.90.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS395904 Servury
 -A INPUT -s 23.155.44.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 68.164.4.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 68.164.16.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 68.164.180.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 69.80.225.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 192.88.180.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS60900 Adrian Trifonov trading as Ssmidge Technologies
@@ -1885,6 +1894,7 @@
 -A INPUT -s 45.85.64.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.153.229.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 62.144.43.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 62.144.52.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.24.183.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 83.98.190.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 93.177.104.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -1893,6 +1903,7 @@
 -A INPUT -s 141.11.120.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 141.11.237.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 146.19.137.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 147.79.8.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 147.79.19.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 150.241.200.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 155.212.45.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -1915,6 +1926,7 @@
 -A INPUT -s 194.156.94.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.156.127.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 212.107.26.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 217.8.204.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.216.147.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.216.251.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.217.72.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2265,6 +2277,7 @@
 -A INPUT -s 169.40.117.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 172.93.185.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 178.22.26.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 178.212.76.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.37.252.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.49.32.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.64.79.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2283,6 +2296,7 @@
 -A INPUT -s 193.8.124.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.8.168.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.111.90.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 194.36.26.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.36.222.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.124.213.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.124.216.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2318,6 +2332,7 @@
 -A INPUT -s 77.90.48.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 80.75.212.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 80.91.223.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 80.224.178.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 80.224.218.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.232.112.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 89.106.71.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2337,6 +2352,7 @@
 -A INPUT -s 193.111.248.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.111.250.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.141.60.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 212.87.191.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 222.167.254.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS213200 Ferdinand Zink trading as Tube-Hosting
 -A INPUT -s 31.6.50.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2393,7 +2409,8 @@
 -A INPUT -s 195.58.145.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 212.107.14.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS216061 Rasa Samaneh Ofogh LLC
--A INPUT -s 94.184.0.0/22 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 94.184.0.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 94.184.2.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.184.5.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 213.176.1.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS203728 BAHU LTD
@@ -2524,7 +2541,7 @@
 -A INPUT -s 94.183.174.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 138.249.125.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 149.245.194.0/23 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 149.245.196.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 149.245.196.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 176.65.134.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 176.65.148.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 176.223.188.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2579,12 +2596,9 @@
 -A INPUT -s 194.62.248.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 198.206.153.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS401626 Netiface America, Inc.
--A INPUT -s 23.132.164.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 64.89.163.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.60.76.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS213755 LUNORY CLOUD SOLUTIONS LTD
 -A INPUT -s 45.134.186.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 45.145.59.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 103.91.146.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS207567 Intezio Worldwide Limited
 -A INPUT -s 191.217.247.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2602,8 +2616,6 @@
 -A INPUT -s 144.31.236.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 150.241.81.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.202.84.0/24 -j REJECT --reject-with icmp-host-unreachable
-# AS214279 DASABO OU
--A INPUT -s 102.215.228.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS215730 H2NEXUS CLOUD SERVICES - FZCO
 -A INPUT -s 2.26.167.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 2.26.191.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2668,7 +2680,7 @@
 # AS35133 Eranium B.V.
 -A INPUT -s 45.13.117.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.18.95.0/24 -j REJECT --reject-with icmp-host-unreachable
-# AS214351 FEMO IT SOLUTIONS LIMITED
+# AS214351 Artur Vovk
 -A INPUT -s 62.60.226.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 192.162.199.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 196.251.107.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2680,12 +2692,13 @@
 -A INPUT -s 185.169.132.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.32.114.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS198584 PIO-Hosting GmbH
--A INPUT -s 40.27.224.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 40.27.59.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 40.27.159.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.87.248.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.135.192.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.153.33.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 51.194.251.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 51.241.240.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 64.89.162.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 64.204.70.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 64.204.115.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 68.164.70.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2696,10 +2709,14 @@
 -A INPUT -s 78.154.116.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 78.154.122.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 79.180.3.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 79.180.108.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 79.183.89.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 82.108.212.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.109.98.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.109.189.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 83.245.64.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.133.216.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 85.133.224.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.82.235.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.83.2.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.85.133.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2721,9 +2738,12 @@
 -A INPUT -s 95.135.54.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 95.135.124.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 103.161.34.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 109.66.197.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 143.14.65.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 143.20.104.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 143.20.124.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 143.20.103.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 143.20.104.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 143.20.121.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 143.20.124.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 145.79.131.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 147.79.0.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.242.148.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2741,6 +2761,12 @@
 -A INPUT -s 176.65.136.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 176.65.138.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 178.94.196.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 178.95.90.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 178.95.96.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 178.95.145.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 178.95.232.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 178.95.234.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 185.105.236.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 192.156.217.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.120.171.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.120.230.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2755,16 +2781,17 @@
 -A INPUT -s 155.117.157.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.196.26.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS210705 Ali Monfared
+-A INPUT -s 85.133.214.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 176.120.17.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS207471 Sokol Media LTD
 -A INPUT -s 93.115.60.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.140.55.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS207350 Arshia Asadi
 -A INPUT -s 195.24.237.0/24 -j REJECT --reject-with icmp-host-unreachable
-# AS49372 w1n ltd
+# AS49372 Anastasiia Hein
 -A INPUT -s 185.217.2.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.222.160.0/24 -j REJECT --reject-with icmp-host-unreachable
-# AS42237 w1n ltd
+# AS42237 Anastasiia Hein
 -A INPUT -s 91.236.116.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.217.0.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.246.128.0/23 -j REJECT --reject-with icmp-host-unreachable
@@ -2775,14 +2802,13 @@
 -A INPUT -s 31.57.248.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 161.248.137.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 216.235.240.0/23 -j REJECT --reject-with icmp-host-unreachable
-# AS58062 w1n ltd
+# AS58062 Anastasiia Hein
 -A INPUT -s 216.235.243.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS214927 PSB HOSTING LTD
 -A INPUT -s 45.155.69.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.115.223.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.209.128.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.232.249.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 185.122.171.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.242.245.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.124.185.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS52053 REDHEBERG Association declaree
@@ -2799,7 +2825,6 @@
 -A INPUT -s 101.45.192.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 101.45.198.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 101.45.200.0/23 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 101.45.203.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 101.45.204.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 101.45.210.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 101.45.248.0/22 -j REJECT --reject-with icmp-host-unreachable
@@ -2847,6 +2872,7 @@
 -A INPUT -s 109.201.128.0/19 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 141.98.80.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 143.20.82.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 151.246.212.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 167.150.21.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 178.214.210.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.7.77.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2893,13 +2919,12 @@
 -A INPUT -s 31.58.54.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 37.98.146.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 37.230.52.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 37.230.55.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 40.27.107.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 45.66.148.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.133.30.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.135.128.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 46.20.102.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 46.20.108.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 46.20.111.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 46.34.37.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 46.34.38.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 46.34.49.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2907,9 +2932,9 @@
 -A INPUT -s 46.229.243.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 46.229.251.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 46.229.253.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 48.103.115.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 51.194.35.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 62.105.198.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 62.132.2.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 62.132.116.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 76.164.200.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 77.67.31.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2917,7 +2942,6 @@
 -A INPUT -s 77.74.123.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 77.93.136.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 78.17.178.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 79.172.193.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 79.176.2.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 79.176.4.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 79.176.11.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2926,6 +2950,7 @@
 -A INPUT -s 79.182.34.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 81.168.10.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.24.91.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 82.47.36.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.110.230.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 83.98.194.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 83.150.216.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2936,12 +2961,10 @@
 -A INPUT -s 85.115.210.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.189.4.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.204.107.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 85.232.191.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 86.107.178.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 86.110.41.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.81.80.0/20 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.82.59.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 87.84.156.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.85.224.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.86.21.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.121.132.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2965,9 +2988,6 @@
 -A INPUT -s 93.114.194.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.118.31.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.118.125.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 94.118.134.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 94.118.177.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 94.118.231.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.118.246.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 95.133.245.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 95.133.247.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -2983,22 +3003,25 @@
 -A INPUT -s 109.65.15.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 109.65.47.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 109.72.124.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 128.65.162.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 138.16.57.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 138.16.59.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 138.16.91.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 138.16.101.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 138.16.111.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 138.249.232.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 138.249.240.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 140.225.214.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 140.233.178.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 141.11.137.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 144.225.66.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 147.79.16.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 150.241.136.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 150.241.240.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 151.242.185.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 151.244.64.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.246.131.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 152.89.126.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 152.237.225.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 153.76.159.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 155.117.180.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 160.21.104.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 160.21.110.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 162.141.80.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 162.141.83.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 162.249.124.0/22 -j REJECT --reject-with icmp-host-unreachable
@@ -3038,22 +3061,22 @@
 -A INPUT -s 192.25.212.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 192.82.166.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 192.132.109.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 192.170.105.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.8.212.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.29.98.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 194.26.137.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.32.127.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 194.33.182.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.39.157.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.50.99.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.122.80.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.179.147.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.246.37.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 195.21.129.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 195.74.93.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 200.141.179.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 200.149.180.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 201.4.20.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 201.8.93.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 201.50.21.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 201.50.104.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 203.14.32.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 203.25.108.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 205.237.109.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -3123,6 +3146,7 @@
 # AS205207 Padiz Dadeh Resan PJSC
 -A INPUT -s 5.160.132.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 5.160.153.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 5.160.164.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 5.160.177.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 5.160.203.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 5.160.208.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -3136,7 +3160,7 @@
 -A INPUT -s 81.88.208.0/20 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.84.40.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.244.0.0/20 -j REJECT --reject-with icmp-host-unreachable
-# AS206728 media-land-llc
+# AS206728 Media Land LLC
 -A INPUT -s 45.141.85.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 91.220.163.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS214438 NexGen Cloud Ltd
@@ -3188,6 +3212,7 @@
 -A INPUT -s 103.197.54.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 104.167.24.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 141.11.68.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 143.14.156.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 143.14.202.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 143.14.216.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 153.56.228.0/22 -j REJECT --reject-with icmp-host-unreachable
@@ -3230,8 +3255,9 @@
 -A INPUT -s 78.153.152.0/23 -j REJECT --reject-with icmp-host-unreachable
 # AS200406 Javid Berbid Mamasani Information Technology Company PJS
 -A INPUT -s 194.5.176.0/22 -j REJECT --reject-with icmp-host-unreachable
-# AS199414 Noah Kolossa
+# AS199414 NeoProtect GmbH
 -A INPUT -s 82.22.5.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 85.155.227.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS214809 Jere Kiitola trading as Stocade
 -A INPUT -s 103.139.88.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 216.109.179.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -3332,6 +3358,13 @@
 -A INPUT -s 195.93.144.0/23 -j REJECT --reject-with icmp-host-unreachable
 # AS215930 CIPHER OPERATIONS DOO BEOGRAD - NOVI BEOGRAD (UAB Host Baltic)
 -A INPUT -s 62.60.130.0/24 -j REJECT --reject-with icmp-host-unreachable
+# AS215124 FLEXICORE SASU
+-A INPUT -s 82.21.3.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 82.21.104.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 95.170.30.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 135.126.24.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 189.31.210.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 189.31.215.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS207043 DEDIK SERVICES LIMITED
 -A INPUT -s 2.27.160.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 2.27.168.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -3370,6 +3403,7 @@
 -A INPUT -s 96.62.224.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 101.1.17.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 141.229.22.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 141.229.127.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 143.203.216.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 143.203.219.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.240.151.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -3428,7 +3462,6 @@
 -A INPUT -s 193.37.41.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.37.44.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.47.61.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 194.34.254.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS264617 GRUPO PANAGLOBAL 15 S.A
 -A INPUT -s 43.245.119.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.38.72.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -3469,11 +3502,15 @@
 -A INPUT -s 46.175.133.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 141.11.11.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS60404 The Infrastructure Group B.V.
+-A INPUT -s 2.27.64.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 5.2.64.0/20 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 5.230.49.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 5.255.96.0/19 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 13.143.203.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 37.235.146.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 37.235.195.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 38.27.36.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 38.74.20.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 38.93.136.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 38.94.107.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 38.97.7.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -3486,11 +3523,12 @@
 -A INPUT -s 48.103.157.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 91.204.73.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 103.251.164.0/22 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 128.254.185.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 149.115.109.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 149.115.110.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 150.129.8.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 150.129.10.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 150.237.72.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 150.237.75.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 163.5.135.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 165.140.93.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 167.253.48.0/23 -j REJECT --reject-with icmp-host-unreachable
@@ -3585,12 +3623,15 @@
 -A INPUT -s 193.233.135.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS200514 KnownSRV Ltd.
 -A INPUT -s 77.81.120.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 80.173.128.0/22 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 80.173.132.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 89.248.67.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 91.208.113.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.66.140.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.192.125.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.192.126.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.145.208.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 213.109.207.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS59514 PE Kucherenko V.V.
 -A INPUT -s 45.10.88.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS213388 IIC RAIL LIMITED
@@ -3714,7 +3755,6 @@
 -A INPUT -s 102.215.230.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 103.120.128.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 103.216.172.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 104.166.70.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 104.234.142.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 104.234.215.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 104.247.201.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -3735,6 +3775,7 @@
 -A INPUT -s 155.117.18.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 157.254.18.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 157.254.187.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 157.254.244.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 162.141.15.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 166.0.16.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 166.88.241.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -3774,7 +3815,6 @@
 -A INPUT -s 193.178.186.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS53755 Input Output Flood LLC
 -A INPUT -s 23.226.64.0/20 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 104.161.8.0/21 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 104.161.16.0/20 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 104.161.32.0/19 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 104.161.64.0/18 -j REJECT --reject-with icmp-host-unreachable
@@ -3796,13 +3836,12 @@
 -A INPUT -s 89.107.28.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.44.160.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.163.80.0/22 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 193.142.108.0/23 -j REJECT --reject-with icmp-host-unreachable
 # AS214337 Webmedia - Nijmegen B.V.
 -A INPUT -s 38.99.84.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 38.211.231.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.129.26.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.227.73.0/24 -j REJECT --reject-with icmp-host-unreachable
-# AS20766 Association Gitoyen
+# AS20766 Gitoyen-NCC
 -A INPUT -s 45.94.17.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.94.19.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 80.67.160.0/19 -j REJECT --reject-with icmp-host-unreachable
@@ -3896,7 +3935,6 @@
 -A INPUT -s 185.78.77.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.177.237.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.232.17.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 194.32.241.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS33911 Tennet Telecom SRL
 -A INPUT -s 77.81.181.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 80.96.197.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -4031,7 +4069,7 @@
 -A INPUT -s 217.177.34.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.177.44.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.179.48.0/23 -j REJECT --reject-with icmp-host-unreachable
-# AS51898 Ak Bulut Soft LLC
+# AS51898 borneokg-1
 -A INPUT -s 77.220.204.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.36.95.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS64457 Matteo Fruhwald trading as PipeHost e.U.
@@ -4529,6 +4567,7 @@
 -A INPUT -s 85.133.219.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.120.127.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.156.167.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 147.78.102.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 154.6.12.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.60.101.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS59406 Aphrodite Group Ltd
@@ -4680,11 +4719,14 @@
 # AS43357 Owl Limited
 -A INPUT -s 45.66.219.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.130.20.0/22 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 45.136.184.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.147.50.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 80.66.197.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 80.66.198.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 88.214.21.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 92.60.40.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 92.118.189.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 92.118.191.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 103.136.147.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 147.78.240.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 176.113.68.0/23 -j REJECT --reject-with icmp-host-unreachable
@@ -4699,6 +4741,8 @@
 # AS23959 Owl Limited
 -A INPUT -s 45.82.76.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.131.155.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 103.125.232.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 185.207.153.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.254.75.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.36.25.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.114.136.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -4947,16 +4991,11 @@
 -A INPUT -s 80.91.71.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.235.75.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS35661 VIRTUA SYSTEMS SAS
--A INPUT -s 5.230.244.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.157.116.0/22 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 64.204.237.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 77.67.9.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.152.252.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 84.75.12.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 84.75.20.0/22 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 87.192.54.0/23 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 87.192.63.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 95.155.152.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 130.78.27.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 135.126.46.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.10.16.0/22 -j REJECT --reject-with icmp-host-unreachable
@@ -4981,12 +5020,11 @@
 -A INPUT -s 109.95.67.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.50.169.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 213.176.0.0/24 -j REJECT --reject-with icmp-host-unreachable
-# AS213693 Imad Nabil Daher trading as ID Performance
+# AS213693 Imad Nabil Daher
 -A INPUT -s 31.56.4.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.65.112.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 109.176.202.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS208137 Feo Prest SRL
--A INPUT -s 62.60.131.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 213.177.179.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 213.209.159.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS211693 NolimitCloud s.r.o
@@ -4998,8 +5036,11 @@
 # AS218749 CYBERLAB LLC
 -A INPUT -s 9.247.66.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 46.29.27.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 80.71.231.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 163.5.165.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 163.245.60.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 163.245.62.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.243.180.0/23 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 185.243.182.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS216150 Nurmukan Zhantorin
 -A INPUT -s 89.125.226.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.183.181.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -5008,10 +5049,7 @@
 -A INPUT -s 201.58.148.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS218439 NUTRAVER LLC
 -A INPUT -s 9.247.72.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 163.5.165.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 163.245.60.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 163.245.62.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 200.96.106.0/24 -j REJECT --reject-with icmp-host-unreachable
+#-A INPUT -s 163.5.165.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS218450 Salimgareyev Vladislav Pavlovich
 -A INPUT -s 185.141.34.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.254.239.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -5065,8 +5103,10 @@
 -A INPUT -s 87.85.226.0/24 -j REJECT --reject-with icmp-host-unreachable
 #-A INPUT -s 89.144.6.0/24 -j REJECT --reject-with icmp-host-unreachable
 #-A INPUT -s 89.144.11.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 91.147.121.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 92.42.201.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.194.84.0/22 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 135.126.79.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.246.132.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 157.173.0.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 157.173.3.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -5126,7 +5166,7 @@
 -A INPUT -s 135.126.34.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 135.126.42.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.3.20.0/24 -j REJECT --reject-with icmp-host-unreachable
-# AS209101 IP Vendetta Inc.
+# AS209101 IP Vendetta Inc. (UAB Host Baltic)
 -A INPUT -s 45.151.91.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.11.182.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.11.190.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -5146,7 +5186,6 @@
 -A INPUT -s 37.16.75.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.11.56.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.11.59.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 45.133.216.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.134.174.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.135.180.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 74.0.19.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -5211,7 +5250,7 @@
 -A INPUT -s 195.216.181.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 195.216.189.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 201.50.96.0/21 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 201.50.104.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 201.50.105.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 201.50.108.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 202.71.14.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 203.32.28.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -5250,6 +5289,7 @@
 -A INPUT -s 2.26.218.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 78.154.103.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 93.115.101.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 217.217.45.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS212512 Detai Prosperous Technologies Limited
 -A INPUT -s 23.185.120.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS39351 31173 Services AB
@@ -5303,6 +5343,7 @@
 -A INPUT -s 195.16.88.0/22 -j REJECT --reject-with icmp-host-unreachable
 # AS213316 DLine Media LLC
 -A INPUT -s 13.143.241.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 103.31.78.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 142.111.174.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 166.1.161.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 167.253.23.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -5400,6 +5441,7 @@
 -A INPUT -s 103.153.157.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS212348 FIVEMSHIELD NETWORK
 -A INPUT -s 31.58.68.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 109.65.165.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS204104 Giti Secure Cloud LLC
 -A INPUT -s 31.56.17.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 31.56.89.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -5412,6 +5454,7 @@
 -A INPUT -s 62.220.120.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 81.12.50.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.107.112.0/22 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 87.107.126.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.107.162.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.107.169.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.107.170.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -5440,6 +5483,8 @@
 -A INPUT -s 45.156.180.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 45.156.192.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.198.48.0/21 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 85.198.56.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 85.198.58.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.101.176.0/20 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 95.38.108.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 95.38.112.0/21 -j REJECT --reject-with icmp-host-unreachable
@@ -5689,6 +5734,7 @@
 -A INPUT -s 185.115.163.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.178.226.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.200.78.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 195.96.129.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 212.46.33.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 216.211.192.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.28.129.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -5709,8 +5755,6 @@
 -A INPUT -s 217.60.21.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.60.185.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS210006 Shereverov Marat Ahmedovich
--A INPUT -s 45.87.249.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 45.154.244.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 86.54.25.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 178.20.210.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS50219 Valence Technology Co.
@@ -5776,6 +5820,7 @@
 -A INPUT -s 150.241.215.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.245.32.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 154.29.80.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 157.254.153.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 167.148.33.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 168.91.126.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 172.82.73.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -5889,6 +5934,7 @@
 -A INPUT -s 45.154.96.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 89.33.194.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 91.209.71.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 178.94.45.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.171.202.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS19879 Qomro, LLC
 -A INPUT -s 23.169.88.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -5951,7 +5997,6 @@
 -A INPUT -s 158.94.208.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 172.111.246.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 178.16.52.0/22 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 193.30.241.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS213520 Senko Digital LLC
 -A INPUT -s 2.26.24.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 2.26.76.0/23 -j REJECT --reject-with icmp-host-unreachable
@@ -6097,7 +6142,6 @@
 -A INPUT -s 102.206.164.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 102.209.91.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS209373 SWISSNET LLC
--A INPUT -s 31.56.209.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.60.103.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.60.195.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS203156 Relayify LLC
@@ -6164,6 +6208,7 @@
 -A INPUT -s 212.47.59.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS219032 Papilio Host Ltd
 -A INPUT -s 79.172.204.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 89.30.174.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS205211 Tilen Barbiric
 -A INPUT -s 44.30.168.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS201124 Daniel Kuk
@@ -6367,6 +6412,7 @@
 -A INPUT -s 185.215.247.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.221.237.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 185.231.59.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 193.36.73.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.36.84.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.163.201.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 194.146.123.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -6487,7 +6533,6 @@
 -A INPUT -s 82.38.199.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.39.141.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.39.189.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 82.39.209.0/24 -j REJECT --reject-with icmp-host-unreachable
 #-A INPUT -s 82.40.24.0/24 -j REJECT --reject-with icmp-host-unreachable
 #-A INPUT -s 82.40.28.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.47.244.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -6553,6 +6598,7 @@
 -A INPUT -s 94.116.92.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.116.112.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.116.128.0/22 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 94.118.6.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.118.180.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 103.236.149.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 104.156.143.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -6570,7 +6616,7 @@
 -A INPUT -s 128.127.148.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 130.78.184.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 134.255.243.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 135.126.52.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 135.126.84.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 140.233.162.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 141.11.35.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 141.98.151.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -6588,7 +6634,6 @@
 -A INPUT -s 168.199.186.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 168.199.227.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 176.223.172.0/22 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 178.95.163.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 178.214.126.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 178.219.7.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 178.239.160.0/20 -j REJECT --reject-with icmp-host-unreachable
@@ -6711,7 +6756,6 @@
 -A INPUT -s 5.83.129.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 5.175.178.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 5.178.101.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 5.231.73.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 31.77.236.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 83.243.86.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.93.10.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -6751,8 +6795,6 @@
 -A INPUT -s 188.209.129.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 191.44.65.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 192.145.54.0/24 -j REJECT --reject-with icmp-host-unreachable
-# AS199417 Serghei Samoilov
-#-A INPUT -s 31.77.188.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS204785 Raul Ghita trading as 'Ghita Telekom'
 -A INPUT -s 2.27.243.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 13.143.176.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -6798,6 +6840,7 @@
 -A INPUT -s 135.126.21.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 135.126.41.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 135.126.63.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 135.126.88.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 153.52.138.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 153.52.140.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 153.52.143.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -6970,6 +7013,9 @@
 -A INPUT -s 186.250.148.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 195.216.165.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 195.216.166.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 199.235.147.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 199.235.180.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 199.235.187.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 205.179.208.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 205.179.219.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 205.179.252.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -7001,7 +7047,6 @@
 -A INPUT -s 104.128.144.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 104.128.152.0/21 -j REJECT --reject-with icmp-host-unreachable
 # AS219498 Artem Kovalchuk
--A INPUT -s 45.140.237.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 79.98.36.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 89.18.163.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 130.78.186.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -7064,6 +7109,7 @@
 -A INPUT -s 82.21.200.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.41.119.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 83.150.218.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 84.75.34.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 141.11.103.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 141.11.234.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 145.223.4.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -7307,8 +7353,6 @@
 -A INPUT -s 5.83.154.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 94.249.138.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS203516 AltunHOST LTD
--A INPUT -s 2.58.152.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 2.58.154.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 5.83.131.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 5.83.135.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 5.175.136.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -7319,7 +7363,6 @@
 -A INPUT -s 194.146.47.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS197769 VPS Dedicated LLC
 -A INPUT -s 31.57.184.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 31.57.216.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 91.231.222.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 102.220.160.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 130.12.180.0/22 -j REJECT --reject-with icmp-host-unreachable
@@ -7647,7 +7690,12 @@
 -A INPUT -s 104.234.112.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 198.89.99.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS58215 Omniline Investment s.r.o.
+-A INPUT -s 82.47.174.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 84.75.133.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 93.152.209.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 141.11.61.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 178.83.152.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 186.241.182.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS209413 DEDIK SERVICES LIMITED
 -A INPUT -s 45.141.232.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 151.243.150.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -7755,6 +7803,7 @@
 -A INPUT -s 43.228.157.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 46.151.182.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 64.89.160.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 64.89.162.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 196.251.102.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 196.251.121.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS219359 Edge Core FZE
@@ -7782,9 +7831,11 @@
 -A INPUT -s 85.133.234.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.133.238.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.133.240.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 86.107.65.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 86.107.64.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 93.117.135.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.210.246.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 188.214.62.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 188.213.222.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 188.214.62.0/23 -j REJECT --reject-with icmp-host-unreachable
 # AS215197 Zero Services GmbH
 -A INPUT -s 23.226.138.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 31.58.36.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -7797,7 +7848,7 @@
 -A INPUT -s 78.105.193.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 78.105.208.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 78.105.210.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 82.24.92.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 82.24.92.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.27.170.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.152.217.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 83.147.33.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -7810,22 +7861,20 @@
 -A INPUT -s 87.85.131.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 87.85.174.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 89.32.172.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 93.118.189.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 93.119.199.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 93.119.231.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 94.118.86.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 94.193.96.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 104.238.3.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 107.148.104.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 108.186.14.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 108.186.149.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 108.186.166.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 115.167.120.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 131.123.4.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 162.141.243.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 162.141.255.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 176.25.200.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 179.254.213.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 187.55.54.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.208.205.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.208.206.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 189.12.164.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 189.12.178.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 189.12.191.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 189.30.113.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -7833,6 +7882,7 @@
 -A INPUT -s 189.31.28.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 189.31.30.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 191.44.99.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 195.21.148.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 195.238.98.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 200.138.19.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 200.138.26.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -7841,10 +7891,9 @@
 -A INPUT -s 206.15.50.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 206.15.58.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 206.15.60.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 206.15.62.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 206.15.62.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 208.90.252.0/23 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 212.189.86.0/23 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 213.209.143.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 212.189.86.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS219337 PLAY2GO - FZCO
 -A INPUT -s 2.27.136.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 2.27.200.0/21 -j REJECT --reject-with icmp-host-unreachable
@@ -7852,6 +7901,7 @@
 -A INPUT -s 13.143.172.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 31.77.8.0/21 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 31.77.16.0/22 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 48.102.32.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 48.102.136.0/21 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 48.102.160.0/20 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 48.102.201.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -7866,7 +7916,6 @@
 -A INPUT -s 149.170.176.0/23 -j REJECT --reject-with icmp-host-unreachable
 # AS153947 FAST ZONE IT
 -A INPUT -s 45.149.60.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 151.247.55.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.187.110.0/24 -j REJECT --reject-with icmp-host-unreachable
 # AS49453 GLOBALLAYER
 -A INPUT -s 5.188.86.0/23 -j REJECT --reject-with icmp-host-unreachable
@@ -7887,7 +7936,6 @@
 -A INPUT -s 77.105.55.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 78.41.63.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 79.176.246.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 80.174.135.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 80.174.203.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 82.40.24.0/21 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 83.245.13.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -7895,7 +7943,6 @@
 -A INPUT -s 84.236.132.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.204.178.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 85.204.183.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 86.105.173.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 86.107.161.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 88.148.21.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 88.223.212.0/23 -j REJECT --reject-with icmp-host-unreachable
@@ -7952,7 +7999,6 @@
 -A INPUT -s 188.95.48.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.95.51.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.95.52.0/22 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 188.208.104.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.208.115.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.208.193.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.208.204.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -7965,6 +8011,7 @@
 -A INPUT -s 188.213.244.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.213.246.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.214.137.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 188.214.138.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 188.214.228.0/23 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 191.44.78.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 193.23.245.0/24 -j REJECT --reject-with icmp-host-unreachable
@@ -7977,7 +8024,6 @@
 -A INPUT -s 212.135.104.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 212.168.200.0/21 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 212.212.28.0/24 -j REJECT --reject-with icmp-host-unreachable
--A INPUT -s 212.212.30.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 213.152.160.0/21 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 213.152.168.0/22 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 213.152.172.0/23 -j REJECT --reject-with icmp-host-unreachable
@@ -7990,6 +8036,25 @@
 -A INPUT -s 213.209.134.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 213.209.157.0/24 -j REJECT --reject-with icmp-host-unreachable
 -A INPUT -s 217.216.191.0/24 -j REJECT --reject-with icmp-host-unreachable
+# AS215305 Mastersoft S.R.L.
+-A INPUT -s 5.180.97.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 45.81.35.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 45.151.180.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 45.151.183.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 46.8.112.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 80.66.69.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 87.251.72.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 103.112.68.0/22 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 103.118.208.0/22 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 103.119.18.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 103.200.28.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 109.248.42.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 136.148.88.0/23 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 144.48.10.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 185.245.40.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 188.130.208.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 192.145.98.0/24 -j REJECT --reject-with icmp-host-unreachable
+-A INPUT -s 195.78.49.0/24 -j REJECT --reject-with icmp-host-unreachable
 #
-# List size: 9,685,760 addresses
+# List size: 9,732,608 addresses
 #

@@ -1,5 +1,5 @@
 #
-# Last Update: 04/12/2026
+# Last Update: 11/12/2026
 #
 /ipv6 firewall address-list
 add list=Blacklist comment="The Shadowserver Foundation, Inc." address=2001:470:1:c84::/64
@@ -36,7 +36,7 @@ add list=Blacklist comment="10439" address=2607:ff10::/32
 # AS211680 NSEC - Sistemas Informaticos, S.A.
 add list=Blacklist comment="211680" address=2a10:3c0:2::/48
 add list=Blacklist comment="211680" address=2a10:3c0:100::/47
-# AS12989 BlackHOST-LTD
+# AS12989 Black HOST Ltd
 add list=Blacklist comment="12989" address=2a01:e940::/48
 add list=Blacklist comment="12989" address=2a01:e943::/48
 add list=Blacklist comment="12989" address=2a01:e944::/48
@@ -51,13 +51,13 @@ add list=Blacklist comment="211607" address=2001:678:e70::/48
 add list=Blacklist comment="211607" address=2a10:b641::/36
 # AS49305 Alsycon B.V.
 add list=Blacklist comment="49305" address=2a0e:3ec0::/29
-# AS49870 Alsycon B.V.
+# AS49870 Alsycon-BV
 add list=Blacklist comment="49870" address=2a0e:3980::/29
 # AS208911 Alsycon B.V.
 add list=Blacklist comment="208911" address=2a11:8280::/29
 # AS57717 FiberXpress BV
 add list=Blacklist comment="57717" address=2a0b:b7c0::/29
-# AS202425 IPV
+# AS202425 IP Volume inc
 add list=Blacklist comment="202425" address=2a02:6c8:8000::/33
 # AS50360 Tamatiya EOOD
 add list=Blacklist comment="50360" address=2001:67c:15e0::/48
@@ -97,7 +97,7 @@ add list=Blacklist comment="210644" address=2a01:e5c0:2000::/35
 add list=Blacklist comment="210644" address=2a01:e5c0:4000::/34
 add list=Blacklist comment="210644" address=2a01:e5c0:8003::/48
 add list=Blacklist comment="210644" address=2a01:e5c0:8004::/48
-add list=Blacklist comment="210644" address=2a01:e5c0:8008::/48
+add list=Blacklist comment="210644" address=2a01:e5c0:8008::/47
 add list=Blacklist comment="210644" address=2a0b:4140::/32
 add list=Blacklist comment="210644" address=2a0e:b107:2780::/46
 add list=Blacklist comment="210644" address=2a12:5940:1::/48
@@ -220,7 +220,7 @@ add list=Blacklist comment="132203" address=240d:c010:20::/44
 add list=Blacklist comment="132203" address=240d:c010:58::/48
 add list=Blacklist comment="132203" address=240d:c010:5c::/48
 add list=Blacklist comment="132203" address=240d:c040::/43
-# AS205100 F3NETZE
+# AS205100 F3 Netze e.V.
 add list=Blacklist comment="205100" address=2a0b:f4c0::/40
 add list=Blacklist comment="205100" address=2a0b:f4c0:100::/48
 add list=Blacklist comment="205100" address=2a0b:f4c0:16c::/48
@@ -338,6 +338,7 @@ add list=Blacklist comment="205941" address=2a13:9500:103::/48
 add list=Blacklist comment="205941" address=2a13:c8c4::/36
 add list=Blacklist comment="205941" address=2a13:c8c4:3000::/36
 add list=Blacklist comment="205941" address=2a13:c8c4:f500::/40
+add list=Blacklist comment="205941" address=2a13:c8c4:fc11::/48
 add list=Blacklist comment="205941" address=2a14:6782:6::/48
 add list=Blacklist comment="205941" address=2a14:7580:ff9e::/48
 # AS202142 PacketHarbor LLC
@@ -349,6 +350,7 @@ add list=Blacklist comment="208226" address=2a0a:79c0:e00::/44
 add list=Blacklist comment="208226" address=2a0a:79c0:1000::/44
 add list=Blacklist comment="208226" address=2a0a:79c0:1400::/44
 add list=Blacklist comment="208226" address=2a0e:4002:a1e0::/44
+add list=Blacklist comment="208226" address=2a0e:4005:4660::/44
 add list=Blacklist comment="208226" address=2a0e:4007:fffe::/48
 #add list=Blacklist comment="208226" address=2a13:9500:20d::/48
 # AS213535 YottaSrc
@@ -486,7 +488,8 @@ add list=Blacklist comment="3214" address=2a09:0:6::/47
 add list=Blacklist comment="3214" address=2a09:0:8::/47
 add list=Blacklist comment="3214" address=2a09:0:11::/48
 add list=Blacklist comment="3214" address=2a09:0:13::/48
-add list=Blacklist comment="3214" address=2a09:0:16::/48
+add list=Blacklist comment="3214" address=2a09:0:16::/47
+add list=Blacklist comment="3214" address=2a09:0:18::/48
 add list=Blacklist comment="3214" address=2a09:0:8000::/47
 add list=Blacklist comment="3214" address=2a09:0:8002::/48
 add list=Blacklist comment="3214" address=2a09:0:9000::/40
@@ -590,7 +593,6 @@ add list=Blacklist comment="51396" address=2a05:b0c6:a200::/39
 add list=Blacklist comment="51396" address=2a05:b0c7:6000::/36
 add list=Blacklist comment="51396" address=2a0a:e2c0::/29
 add list=Blacklist comment="51396" address=2a0e:d00::/29
-add list=Blacklist comment="51396" address=2a0e:4001:2000::/36
 add list=Blacklist comment="51396" address=2a12:1cc7::/32
 add list=Blacklist comment="51396" address=2a12:5a00::/29
 add list=Blacklist comment="51396" address=2a12:6740::/29
@@ -664,7 +666,7 @@ add list=Blacklist comment="216213" address=2a14:c880::/33
 # AS210705 Ali Monfared
 add list=Blacklist comment="210705" address=2a05:9080:3::/48
 add list=Blacklist comment="210705" address=2a05:9080:11::/48
-# AS42237 w1n ltd
+# AS42237 Anastasiia Hein
 add list=Blacklist comment="42237" address=2a0b:c040::/31
 add list=Blacklist comment="42237" address=2a0d:8980::/29
 add list=Blacklist comment="42237" address=2a10:e0c0::/29
@@ -672,7 +674,7 @@ add list=Blacklist comment="42237" address=2a10:e0c0::/29
 add list=Blacklist comment="51031" address=2001:678:12ac::/48
 add list=Blacklist comment="51031" address=2a0f:1cc5:4100::/40
 add list=Blacklist comment="51031" address=2a13:9500:182::/48
-# AS58062 w1n ltd
+# AS58062 Anastasiia Hein
 add list=Blacklist comment="58062" address=2401:b60:3145::/48
 # AS214927 PSB HOSTING LTD
 add list=Blacklist comment="214927" address=2a0c:7886:105::/48
@@ -723,7 +725,7 @@ add list=Blacklist comment="3920" address=2a13:adc0::/46
 add list=Blacklist comment="60539" address=2401:e3a0:1::/48
 add list=Blacklist comment="60539" address=2407:d340:8000::/40
 add list=Blacklist comment="60539" address=2a13:aac0::/29
-# AS206728 media-land-llc
+# AS206728 Media Land LLC
 add list=Blacklist comment="206728" address=2a0b:7ec0:1320::/48
 add list=Blacklist comment="206728" address=2a0b:7ec0:7701::/48
 # AS50917 Diederik Focko de Zee
@@ -777,6 +779,8 @@ add list=Blacklist comment="44947" address=2a13:1640::/29
 add list=Blacklist comment="44947" address=2a13:3cc0::/29
 add list=Blacklist comment="44947" address=2a13:9600::/29
 add list=Blacklist comment="44947" address=2a13:9e40::/29
+# AS215124 FLEXICORE SASU
+add list=Blacklist comment="215124" address=2a13:9500:ea::/48
 # AS207043 DEDIK SERVICES LIMITED
 #add list=Blacklist comment="207043" address=2a03:5840:129::/48
 #add list=Blacklist comment="207043" address=2a03:5840:167::/48
@@ -833,7 +837,6 @@ add list=Blacklist comment="218731" address=2a12:bec4:1c70::/44
 add list=Blacklist comment="218731" address=2a12:bec4:1c90::/44
 # AS218810 Space Web LLC
 add list=Blacklist comment="218810" address=2a0e:ad80::/31
-add list=Blacklist comment="218810" address=2a0e:ad82::/33
 # AS218446 ABDULKADIR YILDIRIM
 add list=Blacklist comment="218446" address=2a11:1fc0:14::/48
 # AS26042 FiberState, LLC
@@ -893,7 +896,7 @@ add list=Blacklist comment="62167" address=2a0b:5800::/32
 # AS214337 Webmedia - Nijmegen B.V.
 add list=Blacklist comment="214337" address=2a0d:2406:3a00::/44
 add list=Blacklist comment="214337" address=2a0d:2406:3c00::/48
-# AS20766 Association Gitoyen
+# AS20766 Gitoyen-NCC
 add list=Blacklist comment="20766" address=2001:910::/32
 add list=Blacklist comment="20766" address=2001:913:4000::/36
 add list=Blacklist comment="20766" address=2a04:9ac2::/32
@@ -914,6 +917,9 @@ add list=Blacklist comment="152320" address=2a06:1281:403a::/48
 add list=Blacklist comment="152320" address=2a0f:1cc5:208::/48
 add list=Blacklist comment="152320" address=2a10:fa80:14::/47
 add list=Blacklist comment="152320" address=2a10:fa81:1d00::/40
+add list=Blacklist comment="152320" address=2a13:a5c7:1888::/48
+add list=Blacklist comment="152320" address=2a13:a5c7:2500::/48
+add list=Blacklist comment="152320" address=2a13:a5c7:25ff::/48
 # AS43861 Circle B B.V.
 add list=Blacklist comment="43861" address=2001:678:348::/48
 add list=Blacklist comment="43861" address=2a13:acc0::/32
@@ -1259,6 +1265,8 @@ add list=Blacklist comment="51837" address=2a0f:6fc2::/32
 add list=Blacklist comment="51837" address=2a0f:c083::/32
 # AS219229 ImpCom International Ltd.
 add list=Blacklist comment="219229" address=2a0c:9a40:8be0::/44
+add list=Blacklist comment="219229" address=2a0c:9a46:a701::/48
+add list=Blacklist comment="219229" address=2a0c:9a46:a702::/48
 # AS37740 IPTP Inc
 add list=Blacklist comment="37740" address=2a03:9d40:4000::/40
 # AS213373 IP Connect Inc
@@ -1279,6 +1287,7 @@ add list=Blacklist comment="43357" address=2a07:d883:300::/48
 add list=Blacklist comment="43357" address=2a07:d883:400::/48
 add list=Blacklist comment="43357" address=2a07:d883:700::/46
 add list=Blacklist comment="43357" address=2a07:d883:704::/47
+add list=Blacklist comment="43357" address=2a07:d883:706::/48
 add list=Blacklist comment="43357" address=2a07:d884::/48
 add list=Blacklist comment="43357" address=2a07:d884:100::/48
 add list=Blacklist comment="43357" address=2a07:d887::/33
@@ -1334,8 +1343,6 @@ add list=Blacklist comment="211138" address=2a06:9801:fc8::/48
 add list=Blacklist comment="198037" address=2a13:7dc0:1000::/36
 add list=Blacklist comment="198037" address=2a13:7dc0:2000::/36
 add list=Blacklist comment="198037" address=2a13:7dc0:4000::/36
-add list=Blacklist comment="198037" address=2a13:7dc7:fffb::/48
-add list=Blacklist comment="198037" address=2a13:7dc7:fffc::/48
 add list=Blacklist comment="198037" address=2a13:7dc7:fffe::/48
 # AS204457 Atlantis Telekomunikasyon Bilisim Hizmetleri San. ve Tic. Ltd. Sti.
 add list=Blacklist comment="204457" address=2a0a:a580::/29
@@ -1387,9 +1394,10 @@ add list=Blacklist comment="35661" address=2a14:7581:9f90::/47
 add list=Blacklist comment="35661" address=2a14:7583:5a00::/40
 # AS35372 GeniusMind S.A.
 add list=Blacklist comment="35372" address=2a0c:b100::/47
-# AS213693 Imad Nabil Daher trading as ID Performance
+# AS213693 Imad Nabil Daher
 add list=Blacklist comment="213693" address=2a0f:85c1:b36::/48
 # AS211693 NolimitCloud s.r.o
+add list=Blacklist comment="211693" address=2a11:1400:5080::/48
 add list=Blacklist comment="211693" address=2a13:9500:19d::/48
 # AS200950 Calibour Limited
 add list=Blacklist comment="200950" address=2602:f2dc:9e::/48
@@ -1430,6 +1438,7 @@ add list=Blacklist comment="49592" address=2602:fa0a:50::/44
 add list=Blacklist comment="49592" address=2a07:cec0:4403::/48
 add list=Blacklist comment="49592" address=2a07:cec0:4404::/48
 #add list=Blacklist comment="49592" address=2a12:bec0:340::/44
+add list=Blacklist comment="49592" address=2a13:df40::/29
 # AS203363 Kuroit Limited
 add list=Blacklist comment="203363" address=2401:8360:a3::/48
 add list=Blacklist comment="203363" address=2a05:4140:19::/48
@@ -1539,6 +1548,7 @@ add list=Blacklist comment="215311" address=2a14:4200::/29
 add list=Blacklist comment="202520" address=2001:678:8e8::/48
 add list=Blacklist comment="202520" address=2001:67c:b58::/48
 add list=Blacklist comment="202520" address=2a0e:b9c0:100::/40
+add list=Blacklist comment="202520" address=2a0e:b9c0:200::/40
 # AS216078 Liam Kremer
 add list=Blacklist comment="216078" address=2a0f:9b40::/29
 add list=Blacklist comment="216078" address=2a13:bb40::/29
@@ -1633,6 +1643,7 @@ add list=Blacklist comment="214762" address=2a06:1283:8904::/48
 add list=Blacklist comment="214762" address=2a06:1283:890c::/48
 add list=Blacklist comment="214762" address=2a06:9801:3400::/40
 add list=Blacklist comment="214762" address=2a06:9801:3500::/44
+add list=Blacklist comment="214762" address=2a06:9801:3562::/48
 add list=Blacklist comment="214762" address=2a07:54c1:c000::/44
 add list=Blacklist comment="214762" address=2a0f:85c1:80b::/48
 add list=Blacklist comment="214762" address=2a0f:b240:5c00::/40
@@ -1715,7 +1726,7 @@ add list=Blacklist comment="201124" address=2a0b:4e07:2b::/48
 add list=Blacklist comment="201124" address=2a14:6782:4::/48
 # AS212094 Andre Schmidt
 add list=Blacklist comment="212094" address=2a0e:97c0:489::/48
-add list=Blacklist comment="212094" address=2a0e:97c0:48a::/48
+add list=Blacklist comment="212094" address=2a0e:97c0:48a::/47
 # AS216215 Xantho UAB
 add list=Blacklist comment="216215" address=2a05:9a40::/29
 add list=Blacklist comment="216215" address=2a06:5fc0::/29
