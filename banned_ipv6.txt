@@ -1,5 +1,5 @@
 #
-# Last Update: 18/12/2026
+# Last Update: 25/12/2026
 #
 #
 # IPv6 static ingoing traffic blocklist
@@ -138,6 +138,7 @@
 -A INPUT -s 2a01:ecc0:3::/48 -j DROP
 -A INPUT -s 2a01:ecc0:4::/48 -j DROP
 -A INPUT -s 2a01:ecc0:10::/48 -j DROP
+-A INPUT -s 2a01:ecc0:281::/48 -j DROP
 -A INPUT -s 2a01:ecc0:640::/42 -j DROP
 -A INPUT -s 2a0f:cdc6:1005::/48 -j DROP
 # AS43278 Castles LLC
@@ -161,7 +162,7 @@
 -A INPUT -s 2a0b:64c0:100::/47 -j DROP
 -A INPUT -s 2a0b:64c0:200::/47 -j DROP
 -A INPUT -s 2a0b:64c0:800::/46 -j DROP
--A INPUT -s 2a0b:64c0:840::/48 -j DROP
+-A INPUT -s 2a0b:64c0:840::/47 -j DROP
 -A INPUT -s 2a0b:64c0:f000::/46 -j DROP
 -A INPUT -s 2a0b:64c0:f004::/47 -j DROP
 -A INPUT -s 2a0b:64c0:f800::/46 -j DROP
@@ -186,12 +187,9 @@
 # AS210352 Yijia Xu
 -A INPUT -s 2406:840:9178::/48 -j DROP
 -A INPUT -s 2602:f92a:a47d::/48 -j DROP
--A INPUT -s 2a0f:1cc5:f00::/48 -j DROP
--A INPUT -s 2a0f:1cc5:f02::/47 -j DROP
--A INPUT -s 2a0f:1cc5:f04::/46 -j DROP
+-A INPUT -s 2a0f:1cc5:f00::/45 -j DROP
 -A INPUT -s 2a0f:1cc5:f08::/47 -j DROP
--A INPUT -s 2a0f:1cc5:f10::/48 -j DROP
--A INPUT -s 2a0f:1cc5:f12::/47 -j DROP
+-A INPUT -s 2a0f:1cc5:f10::/46 -j DROP
 -A INPUT -s 2a0f:1cc5:f14::/48 -j DROP
 -A INPUT -s 2a0f:1cc5:fff::/48 -j DROP
 # AS215540 GLOBAL CONNECTIVITY SOLUTIONS LLP
@@ -316,6 +314,7 @@
 -A INPUT -s 2a06:9801:fc4::/48 -j DROP
 -A INPUT -s 2a06:9801:15cd::/48 -j DROP
 -A INPUT -s 2a06:9801:3523::/48 -j DROP
+-A INPUT -s 2a06:9801:35bf::/48 -j DROP
 # AS61280 FGUP GRCHC (Russian goverment)
 -A INPUT -s 2a0c:a9c7:156::/47 -j DROP
 -A INPUT -s 2a0c:a9c7:158::/48 -j DROP
@@ -340,7 +339,6 @@
 -A INPUT -s 2a0f:b240:1410::/48 -j DROP
 -A INPUT -s 2a0f:b240:1417::/48 -j DROP
 -A INPUT -s 2a0f:b240:1418::/48 -j DROP
--A INPUT -s 2a0f:e3c0::/29 -j DROP
 -A INPUT -s 2a13:c3c4::/30 -j DROP
 # AS44097 CLEMENT CAVADORE
 -A INPUT -s 2001:67c:ec::/48 -j DROP
@@ -353,6 +351,7 @@
 -A INPUT -s 2a10:fa82::/32 -j DROP
 -A INPUT -s 2a12:5842::/36 -j DROP
 -A INPUT -s 2a12:5842:3000::/36 -j DROP
+-A INPUT -s 2a12:5842:4000::/36 -j DROP
 -A INPUT -s 2a13:9500:103::/48 -j DROP
 -A INPUT -s 2a13:c8c4::/36 -j DROP
 -A INPUT -s 2a13:c8c4:2150::/47 -j DROP
@@ -365,6 +364,7 @@
 -A INPUT -s 2a14:7580:ff9e::/48 -j DROP
 # AS202142 PacketHarbor LLC
 -A INPUT -s 2a07:54c1:6000::/36 -j DROP
+-A INPUT -s 2a07:54c1:8d20::/44 -j DROP
 # AS208226 Ouiheberg SARL
 -A INPUT -s 2a06:e881:7000::/44 -j DROP
 -A INPUT -s 2a0a:79c0:e00::/44 -j DROP
@@ -405,6 +405,7 @@
 -A INPUT -s 2602:f50c:220::/47 -j DROP
 -A INPUT -s 2602:f50c:230::/47 -j DROP
 -A INPUT -s 2602:f50c:240::/47 -j DROP
+-A INPUT -s 2602:f50c:250::/47 -j DROP
 -A INPUT -s 2602:f50c:410::/47 -j DROP
 -A INPUT -s 2602:f50c:610::/47 -j DROP
 -A INPUT -s 2602:f50c:620::/47 -j DROP
@@ -425,6 +426,8 @@
 -A INPUT -s 2a07:54c1:8c72::/47 -j DROP
 -A INPUT -s 2a07:54c1:8c80::/48 -j DROP
 -A INPUT -s 2a07:54c1:8c82::/47 -j DROP
+-A INPUT -s 2a07:54c1:8c90::/47 -j DROP
+-A INPUT -s 2a07:54c1:8c92::/48 -j DROP
 -A INPUT -s 2a07:54c1:8ca0::/48 -j DROP
 # AS402554 FFxF Canada
 -A INPUT -s 2602:f3a4::/40 -j DROP
@@ -508,7 +511,8 @@
 -A INPUT -s 2a09:0:13::/48 -j DROP
 -A INPUT -s 2a09:0:16::/47 -j DROP
 -A INPUT -s 2a09:0:18::/48 -j DROP
--A INPUT -s 2a09:0:8000::/46 -j DROP
+-A INPUT -s 2a09:0:8001::/48 -j DROP
+-A INPUT -s 2a09:0:8002::/47 -j DROP
 -A INPUT -s 2a09:0:8004::/48 -j DROP
 -A INPUT -s 2a09:0:9000::/40 -j DROP
 -A INPUT -s 2a0b:89c0::/31 -j DROP
@@ -726,6 +730,7 @@
 -A INPUT -s 2a12:3200:7000::/36 -j DROP
 -A INPUT -s 2a12:3200:8000::/36 -j DROP
 -A INPUT -s 2a12:3200:9000::/48 -j DROP
+-A INPUT -s 2a12:de00::/29 -j DROP
 -A INPUT -s 2a14:62c0::/29 -j DROP
 # AS132825 MYTEK TRADING PTY LTD
 -A INPUT -s 2001:df0:fbc0::/48 -j DROP
@@ -889,6 +894,7 @@
 -A INPUT -s 2a07:cec0:4800::/48 -j DROP
 -A INPUT -s 2a07:cec0:4900::/48 -j DROP
 -A INPUT -s 2a07:cec4::/30 -j DROP
+-A INPUT -s 2a09:3f02::/32 -j DROP
 -A INPUT -s 2a0c:9a40:8570::/48 -j DROP
 -A INPUT -s 2a0f:5582::/32 -j DROP
 -A INPUT -s 2a12:bec4:19a0::/46 -j DROP
@@ -1039,6 +1045,7 @@
 -A INPUT -s 2a0f:ca83:1234::/48 -j DROP
 -A INPUT -s 2a0f:ca83:1337::/48 -j DROP
 -A INPUT -s 2a0f:ca84::/40 -j DROP
+-A INPUT -s 2a0f:ca85::/40 -j DROP
 -A INPUT -s 2a0f:ca86::/40 -j DROP
 -A INPUT -s 2a13:29c0::/29 -j DROP
 # AS60326 0xDEADBEEF LTD
@@ -1390,20 +1397,21 @@
 # AS35661 VIRTUA SYSTEMS SAS
 -A INPUT -s 2001:678:dcc::/48 -j DROP
 -A INPUT -s 2602:f72e:800::/37 -j DROP
--A INPUT -s 2602:fa02:f00::/40 -j DROP
 -A INPUT -s 2a03:5840::/32 -j DROP
--A INPUT -s 2a05:dfc3:5000::/36 -j DROP
+-A INPUT -s 2a05:dfc3:5905::/48 -j DROP
+-A INPUT -s 2a05:dfc3:5eb9::/48 -j DROP
 -A INPUT -s 2a05:dfc3:7000::/38 -j DROP
--A INPUT -s 2a06:9801:3000::/40 -j DROP
 -A INPUT -s 2a06:9801:3937::/48 -j DROP
 -A INPUT -s 2a07:8dc0::/31 -j DROP
 -A INPUT -s 2a09:54c5::/40 -j DROP
 -A INPUT -s 2a0d:e680::/32 -j DROP
+-A INPUT -s 2a0f:6284:505e::/48 -j DROP
+-A INPUT -s 2a0f:6284:5f61::/48 -j DROP
 -A INPUT -s 2a0f:9400:738b::/48 -j DROP
 -A INPUT -s 2a10:fa80:7::/48 -j DROP
 -A INPUT -s 2a10:fa80:120::/44 -j DROP
+-A INPUT -s 2a10:fa81:3600::/40 -j DROP
 -A INPUT -s 2a13:9500:187::/48 -j DROP
--A INPUT -s 2a14:7581:9f90::/47 -j DROP
 -A INPUT -s 2a14:7583:5a00::/40 -j DROP
 # AS35372 GeniusMind S.A.
 -A INPUT -s 2a0c:b100::/47 -j DROP
@@ -1420,7 +1428,6 @@
 -A INPUT -s 2a0f:6284:1200::/40 -j DROP
 -A INPUT -s 2a0f:85c1:8d0::/44 -j DROP
 -A INPUT -s 2a10:ccc0:100::/44 -j DROP
--A INPUT -s 2a14:7583:ffe0::/44 -j DROP
 -A INPUT -s 2a14:c380:360::/44 -j DROP
 -A INPUT -s 2a14:c380:700::/40 -j DROP
 # AS213850 Justin Harth
@@ -1441,8 +1448,6 @@
 -A INPUT -s 2a0f:9400:7722::/48 -j DROP
 -A INPUT -s 2a14:1ec1:1300::/40 -j DROP
 -A INPUT -s 2a14:1ec1:1400::/40 -j DROP
-# AS64107 RACK SPHERE HOSTING S.A.
--A INPUT -s 2803:6e20::/32 -j DROP
 # AS49592 Pipe Networks GmbH
 -A INPUT -s 2001:3280::/29 -j DROP
 -A INPUT -s 2602:fa0a:10::/44 -j DROP
@@ -1450,7 +1455,6 @@
 -A INPUT -s 2602:fa0a:50::/44 -j DROP
 -A INPUT -s 2a07:cec0:4403::/48 -j DROP
 -A INPUT -s 2a07:cec0:4404::/48 -j DROP
--A INPUT -s 2a13:df40::/29 -j DROP
 # AS203363 Kuroit Limited
 -A INPUT -s 2401:8360:a3::/48 -j DROP
 -A INPUT -s 2a05:4140:19::/48 -j DROP
@@ -1511,6 +1515,8 @@
 #-A INPUT -s 2a12:de40:50::/48 -j DROP
 # AS140941 Full Time Hosting
 -A INPUT -s 2001:df4:4f80::/48 -j DROP
+# AS212348 FIVEMSHIELD NETWORK
+-A INPUT -s 2a13:c7c0:b000::/48 -j DROP
 # AS204104 Giti Secure Cloud LLC
 -A INPUT -s 2a10:ed40:2::/48 -j DROP
 -A INPUT -s 2a10:ed40:5::/48 -j DROP
@@ -1570,6 +1576,8 @@
 -A INPUT -s 2a14:c380:4000::/40 -j DROP
 -A INPUT -s 2a14:c380:5000::/40 -j DROP
 -A INPUT -s 2a14:c380:6000::/40 -j DROP
+-A INPUT -s 2a14:c381::/32 -j DROP
+#-A INPUT -s 2a14:c382::/32 -j DROP
 # AS211507 Julian Achter
 -A INPUT -s 2a14:7583:ffa0::/44 -j DROP
 -A INPUT -s 2a14:c380:35::/48 -j DROP
@@ -1580,7 +1588,7 @@
 -A INPUT -s 2a14:c380:600::/40 -j DROP
 -A INPUT -s 2a14:c380:c70::/44 -j DROP
 -A INPUT -s 2a14:c380:d70::/44 -j DROP
--A INPUT -s 2a14:c381::/32 -j DROP
+#-A INPUT -s 2a14:c381::/32 -j DROP
 -A INPUT -s 2a14:c382::/31 -j DROP
 -A INPUT -s 2a14:c384::/31 -j DROP
 -A INPUT -s 2a14:c386::/32 -j DROP
@@ -1607,6 +1615,7 @@
 -A INPUT -s 2605:9880:400::/41 -j DROP
 -A INPUT -s 2620:e1:8000::/48 -j DROP
 -A INPUT -s 2a02:2fc0:2d::/48 -j DROP
+-A INPUT -s 2a0b:ac04::/48 -j DROP
 -A INPUT -s 2a0c:8fc3::/40 -j DROP
 -A INPUT -s 2a0c:8fc3:6400::/40 -j DROP
 -A INPUT -s 2a0c:8fc3:8000::/40 -j DROP
@@ -1675,7 +1684,6 @@
 -A INPUT -s 2a12:bec4:1de0::/44 -j DROP
 -A INPUT -s 2a12:bec4:1e50::/44 -j DROP
 # AS400529 Infraly, LLC
--A INPUT -s 2600:3500:c20::/48 -j DROP
 -A INPUT -s 2602:fabf::/36 -j DROP
 # AS14490 Nexavo Ltd.
 -A INPUT -s 2602:fa70:30::/44 -j DROP
@@ -1738,19 +1746,13 @@
 # AS201124 Daniel Kuk
 -A INPUT -s 2a0b:4e07:2b::/48 -j DROP
 # AS212094 Andre Schmidt
--A INPUT -s 2a0e:97c0:489::/48 -j DROP
--A INPUT -s 2a0e:97c0:48a::/47 -j DROP
+-A INPUT -s 2a0e:97c0:480::/46 -j DROP
+-A INPUT -s 2a0e:97c0:484::/47 -j DROP
+-A INPUT -s 2a0e:97c0:486::/48 -j DROP
 # AS216215 Xantho UAB
 -A INPUT -s 2a05:9a40::/29 -j DROP
--A INPUT -s 2a06:5fc0::/29 -j DROP
 -A INPUT -s 2a0b:a4c0::/29 -j DROP
--A INPUT -s 2a10:b40::/29 -j DROP
 -A INPUT -s 2a10:3f80::/29 -j DROP
--A INPUT -s 2a13:b4c0::/29 -j DROP
--A INPUT -s 2a13:b9c0::/29 -j DROP
--A INPUT -s 2a13:c340::/29 -j DROP
--A INPUT -s 2a14:42c0::/29 -j DROP
--A INPUT -s 2a14:68c0::/29 -j DROP
 # AS219097 Fanth sp. z o.o.
 -A INPUT -s 2a0c:b641:670::/44 -j DROP
 # AS215460 Daniel Mishayev
@@ -1804,6 +1806,8 @@
 -A INPUT -s 2a14:7980::/32 -j DROP
 # AS213905 ISPLABS LIMITED
 #-A INPUT -s 2a01:ecc0:680::/44 -j DROP
+-A INPUT -s 2a06:9801:30a0::/44 -j DROP
+-A INPUT -s 2a06:9801:3529::/48 -j DROP
 -A INPUT -s 2a0b:4e07:45::/48 -j DROP
 -A INPUT -s 2a14:c380:152::/48 -j DROP
 -A INPUT -s 2a14:c380:155::/48 -j DROP
@@ -1854,10 +1858,6 @@
 -A INPUT -s 2602:20c::/40 -j DROP
 -A INPUT -s 2602:fab7::/41 -j DROP
 -A INPUT -s 2607:fae0:f200::/44 -j DROP
-# AS399628 Internet Measurement Research
--A INPUT -s 2620:96:a000::/46 -j DROP
--A INPUT -s 2620:96:a004::/47 -j DROP
--A INPUT -s 2620:96:a006::/48 -j DROP
 # AS219498 Artem Kovalchuk
 -A INPUT -s 2a0d:d940:9009::/48 -j DROP
 # AS207994 Blockchain Creek B.V.
@@ -1913,7 +1913,7 @@
 -A INPUT -s 2a0e:4001:20::/44 -j DROP
 -A INPUT -s 2a0e:4007:fff4::/48 -j DROP
 # AS215375 Luca Nowak
--A INPUT -s 2a14:6781:1400::/38 -j DROP
+-A INPUT -s 2a14:6781:1400::/46 -j DROP
 -A INPUT -s 2a14:7583:ef50::/47 -j DROP
 -A INPUT -s 2a14:7583:ef52::/48 -j DROP
 # AS203516 AltunHOST LTD
@@ -2013,5 +2013,5 @@
 -A INPUT -s 2a10:9100:8::/48 -j DROP
 -A INPUT -s 2a14:bc80:101::/48 -j DROP
 #
-# Count of \64: 8467442892800.0
+# Count of \64: 8192499843072.0
 #
