@@ -1,5 +1,5 @@
 #
-# Last Update: 25/12/2026
+# Last Update: 01/01/2027
 #
 #
 # IPv6 static ingoing traffic blocklist
@@ -354,7 +354,6 @@
 -A INPUT -s 2a12:5842:4000::/36 -j DROP
 -A INPUT -s 2a13:9500:103::/48 -j DROP
 -A INPUT -s 2a13:c8c4::/36 -j DROP
--A INPUT -s 2a13:c8c4:2150::/47 -j DROP
 -A INPUT -s 2a13:c8c4:3000::/36 -j DROP
 -A INPUT -s 2a13:c8c4:9299::/48 -j DROP
 -A INPUT -s 2a13:c8c4:9997::/48 -j DROP
@@ -625,7 +624,7 @@
 -A INPUT -s 2a14:7c0:6200::/39 -j DROP
 -A INPUT -s 2a14:7c0:f400::/38 -j DROP
 -A INPUT -s 2a14:7c1::/32 -j DROP
--A INPUT -s 2a14:7c2::/31 -j DROP
+-A INPUT -s 2a14:7c2::/32 -j DROP
 -A INPUT -s 2a14:7c4::/30 -j DROP
 -A INPUT -s 2a14:8000::/29 -j DROP
 # AS214209 Internet Magnate (Pty) Ltd
@@ -636,7 +635,6 @@
 -A INPUT -s 2a14:7c0:1740::/48 -j DROP
 # AS215085 Maik Polman trading as PixelHosting
 -A INPUT -s 2a06:9f41::/32 -j DROP
--A INPUT -s 2a06:9f46::/32 -j DROP
 # AS214865 Falco Nordmann
 -A INPUT -s 2a14:5140:100::/40 -j DROP
 -A INPUT -s 2a14:5140:300::/40 -j DROP
@@ -724,6 +722,8 @@
 # AS25198 INTERKVM HOST SRL
 -A INPUT -s 2a01:7120:7::/48 -j DROP
 -A INPUT -s 2a0b:3e00::/29 -j DROP
+-A INPUT -s 2a0e:4001:7f80::/44 -j DROP
+-A INPUT -s 2a0e:4005:9a00::/44 -j DROP
 -A INPUT -s 2a12:3200::/35 -j DROP
 -A INPUT -s 2a12:3200:2000::/36 -j DROP
 -A INPUT -s 2a12:3200:4000::/35 -j DROP
@@ -860,6 +860,7 @@
 -A INPUT -s 2602:294::/47 -j DROP
 -A INPUT -s 2602:294:2::/48 -j DROP
 -A INPUT -s 2602:294:4::/48 -j DROP
+-A INPUT -s 2602:294:11::/48 -j DROP
 -A INPUT -s 2602:f66f:10::/48 -j DROP
 -A INPUT -s 2602:f919:100::/48 -j DROP
 -A INPUT -s 2602:f919:102::/48 -j DROP
@@ -1393,18 +1394,21 @@
 # AS328383 xTom Limited
 -A INPUT -s 2c0f:ec00::/48 -j DROP
 # AS214382 Bulent Aydin trading as Hostlayici
+-A INPUT -s 2a10:fa81:3800::/40 -j DROP
 -A INPUT -s 2a13:a440:8::/48 -j DROP
 # AS35661 VIRTUA SYSTEMS SAS
 -A INPUT -s 2001:678:dcc::/48 -j DROP
 -A INPUT -s 2602:f72e:800::/37 -j DROP
 -A INPUT -s 2a03:5840::/32 -j DROP
+-A INPUT -s 2a05:dfc3:5277::/48 -j DROP
 -A INPUT -s 2a05:dfc3:5905::/48 -j DROP
--A INPUT -s 2a05:dfc3:5eb9::/48 -j DROP
--A INPUT -s 2a05:dfc3:7000::/38 -j DROP
 -A INPUT -s 2a06:9801:3937::/48 -j DROP
 -A INPUT -s 2a07:8dc0::/31 -j DROP
 -A INPUT -s 2a09:54c5::/40 -j DROP
+-A INPUT -s 2a0a:6044:e95f::/48 -j DROP
 -A INPUT -s 2a0d:e680::/32 -j DROP
+-A INPUT -s 2a0e:4003:a630::/44 -j DROP
+-A INPUT -s 2a0f:6280:1111::/48 -j DROP
 -A INPUT -s 2a0f:6284:505e::/48 -j DROP
 -A INPUT -s 2a0f:6284:5f61::/48 -j DROP
 -A INPUT -s 2a0f:9400:738b::/48 -j DROP
@@ -1413,6 +1417,7 @@
 -A INPUT -s 2a10:fa81:3600::/40 -j DROP
 -A INPUT -s 2a13:9500:187::/48 -j DROP
 -A INPUT -s 2a14:7583:5a00::/40 -j DROP
+-A INPUT -s 2a14:7583:8e00::/40 -j DROP
 # AS35372 GeniusMind S.A.
 -A INPUT -s 2a0c:b100::/47 -j DROP
 # AS213693 Imad Nabil Daher
@@ -1511,6 +1516,7 @@
 -A INPUT -s 2a01:ecc0:d80::/42 -j DROP
 -A INPUT -s 2a01:ecc0:8000::/39 -j DROP
 # AS62403 PletX GmbH
+-A INPUT -s 2a10:ed40:a::/47 -j DROP
 #-A INPUT -s 2a12:de40:49::/48 -j DROP
 #-A INPUT -s 2a12:de40:50::/48 -j DROP
 # AS140941 Full Time Hosting
@@ -1521,7 +1527,7 @@
 -A INPUT -s 2a10:ed40:2::/48 -j DROP
 -A INPUT -s 2a10:ed40:5::/48 -j DROP
 -A INPUT -s 2a10:ed40:9::/48 -j DROP
--A INPUT -s 2a10:ed40:a::/47 -j DROP
+#-A INPUT -s 2a10:ed40:a::/47 -j DROP
 # AS202468 AbrArvan
 -A INPUT -s 2a07:3900::/29 -j DROP
 # AS215439 PLAY2GO INTERNATIONAL LIMITED
@@ -1614,6 +1620,7 @@
 -A INPUT -s 2605:9880:380::/41 -j DROP
 -A INPUT -s 2605:9880:400::/41 -j DROP
 -A INPUT -s 2620:e1:8000::/48 -j DROP
+-A INPUT -s 2a02:2fc0:3::/48 -j DROP
 -A INPUT -s 2a02:2fc0:2d::/48 -j DROP
 -A INPUT -s 2a0b:ac04::/48 -j DROP
 -A INPUT -s 2a0c:8fc3::/40 -j DROP
@@ -1718,8 +1725,6 @@
 -A INPUT -s 2a0f:6284:1a0::/44 -j DROP
 -A INPUT -s 2a0f:6284:1f0::/48 -j DROP
 -A INPUT -s 2a0f:6284:4200::/44 -j DROP
-# AS203156 Relayify LLC
--A INPUT -s 2a03:ecc0::/29 -j DROP
 # AS58232 Parsun Network Solutions PTY LTD
 -A INPUT -s 2a05:9080:5::/48 -j DROP
 # AS198189 Throttle Limited
@@ -1751,8 +1756,6 @@
 -A INPUT -s 2a0e:97c0:486::/48 -j DROP
 # AS216215 Xantho UAB
 -A INPUT -s 2a05:9a40::/29 -j DROP
--A INPUT -s 2a0b:a4c0::/29 -j DROP
--A INPUT -s 2a10:3f80::/29 -j DROP
 # AS219097 Fanth sp. z o.o.
 -A INPUT -s 2a0c:b641:670::/44 -j DROP
 # AS215460 Daniel Mishayev
@@ -1805,6 +1808,7 @@
 -A INPUT -s 2a0e:b084::/30 -j DROP
 -A INPUT -s 2a14:7980::/32 -j DROP
 # AS213905 ISPLABS LIMITED
+-A INPUT -s 2602:fa02:f10::/44 -j DROP
 #-A INPUT -s 2a01:ecc0:680::/44 -j DROP
 -A INPUT -s 2a06:9801:30a0::/44 -j DROP
 -A INPUT -s 2a06:9801:3529::/48 -j DROP
@@ -1881,7 +1885,6 @@
 # AS215114 Stevan Durand--L'Hours t/a SLBCLOUD
 -A INPUT -s 2a12:bec4:1190::/44 -j DROP
 -A INPUT -s 2a13:9500:145::/48 -j DROP
--A INPUT -s 2a13:9500:219::/48 -j DROP
 # AS35278 SPRINTHOST.RU LLC
 -A INPUT -s 2a0a:2b41::/32 -j DROP
 -A INPUT -s 2a0a:2b42::/31 -j DROP
@@ -1979,7 +1982,7 @@
 -A INPUT -s 2a05:1640:1::/48 -j DROP
 # AS218143 Nexus Partners Limited
 -A INPUT -s 2602:f700:13::/48 -j DROP
-# AS34689 Castlegem SRL
+# AS34689 hosteroid
 -A INPUT -s 2a05:5502::/32 -j DROP
 -A INPUT -s 2a13:9400::/30 -j DROP
 -A INPUT -s 2a13:9404::/32 -j DROP
@@ -2012,6 +2015,8 @@
 -A INPUT -s 2a10:9100:4::/48 -j DROP
 -A INPUT -s 2a10:9100:8::/48 -j DROP
 -A INPUT -s 2a14:bc80:101::/48 -j DROP
+# AS132824 Beyotta Network LLP
+-A INPUT -s 2403:e840:fffe::/48 -j DROP
 #
-# Count of \64: 8192499843072.0
+# Count of \64: 8080801464320.0
 #
